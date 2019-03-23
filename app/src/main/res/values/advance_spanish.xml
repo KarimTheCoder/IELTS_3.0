@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+    <string-array name="advance_spanish">
+        <item> "Acuático"  </item>
+        <item> "La colección"  </item>
+        <item> "Miríada"  </item>
+        <item> "Terrestre"  </item>
+        <item> "Vegetación"  </item>
+        <item> "Anfibio"  </item>
+        <item> "Residuo"  </item>
+        <item> "Obliterar"  </item>
+        <item> "Biodiversidad"  </item>
+        <item> "Hemisferio"  </item>
+        <item> "Imperativo"  </item>
+        <item> "Nocturno"  </item>
+        <item> "Oscuro"  </item>
+        <item> "Infaliblemente"  </item>
+        <item> "Exposición"  </item>
+        <item> "Diluido"  </item>
+        <item> "Elástico"  </item>
+        <item> "Duna"  </item>
+        <item> "Fotosíntesis"  </item>
+        <item> "Concentración"  </item>
+        <item> "Espinoso"  </item>
+        <item> "Conservar "  </item>
+        <item> "Pausadamente "  </item>
+        <item> "Intelectual "  </item>
+        <item> "Abrumar "  </item>
+        <item> "Pasivo "  </item>
+        <item> "Pasatiempo"  </item>
+        <item> "Reticente "  </item>
+        <item> "Impulso"  </item>
+        <item> "Antiguo "  </item>
+        <item> "Grandiosidad "  </item>
+        <item> "Preventivo"  </item>
+        <item> "Renovación "  </item>
+        <item> "Carro"  </item>
+        <item> "Mimo"  </item>
+        <item> "Accidentado"  </item>
+        <item> "Riguroso "  </item>
+        <item> "Esculpir"  </item>
+        <item> "Viajero diario al trabajo"  </item>
+        <item> "Monetario "  </item>
+        <item> "Paso pesado"  </item>
+        <item> "Despatarrarse "  </item>
+        <item> "Abarcar "  </item>
+        <item> "Excavar"  </item>
+        <item> "Inscribir "  </item>
+        <item> "Mitología"  </item>
+        <item> "Ganado"  </item>
+        <item> "Junco"  </item>
+        <item> "Acompañar "  </item>
+        <item> "Evocar "  </item>
+        <item> "Estereotipo"  </item>
+        <item> "Culminar"  </item>
+        <item> "Fragilidad"  </item>
+        <item> "Ilusión"  </item>
+        <item> "Retratar "  </item>
+        <item> "Apoyar "  </item>
+        <item> "Payasadas"  </item>
+        <item> "Corpóreo"  </item>
+        <item> "Administrar "  </item>
+        <item> "Desenfrenado "  </item>
+        <item> "Tallo"  </item>
+        <item> "Vacante"  </item>
+        <item> "Sobrecargar"  </item>
+        <item> "Empeorar "  </item>
+        <item> "Placebo"  </item>
+        <item> "Balsa"  </item>
+        <item> "Brisa"  </item>
+        <item> "Esfuerzo"  </item>
+        <item> "Inscribirse "  </item>
+        <item> "Afilar"  </item>
+        <item> "Complejo turístico"  </item>
+        <item> "Botánica"  </item>
+        <item> "A flote"  </item>
+        <item> "Personalizar"  </item>
+        <item> "Conglomerado"  </item>
+        <item> "Constantemente"  </item>
+        <item> "Aprobación"  </item>
+        <item> "Fugaz "  </item>
+        <item> "Superar "  </item>
+        <item> "Grapa"  </item>
+        <item> "Consultar con"  </item>
+        <item> "Bendición"  </item>
+        <item> "Coincidir"  </item>
+        <item> "Afrontar "  </item>
+        <item> "Imponer "  </item>
+        <item> "Interactuar"  </item>
+        <item> "Estadística "  </item>
+        <item> "Susceptible"  </item>
+        <item> "Sufrir "  </item>
+        <item> "Ausencia"  </item>
+        <item> "Nefasto "  </item>
+        <item> "Discrepancia"  </item>
+        <item> "Igualdad"  </item>
+        <item> "Desordenado"  </item>
+        <item> "Inestimable"  </item>
+        <item> "Hacer necesario "  </item>
+        <item> "Esparcimiento"  </item>
+        <item> "Terreno"  </item>
+        <item> "Pesado"  </item>
+        <item> "Infranqueable"  </item>
+        <item> "Accesible "  </item>
+        <item> "Auditivo "  </item>
+        <item> "Pasillo"  </item>
+        <item> "No estarse quieto "  </item>
+        <item> "Incorporar "  </item>
+        <item> "Manipular "  </item>
+        <item> "Obstrucción "  </item>
+        <item> "Inquisitivo "  </item>
+        <item> "Correctivo "  </item>
+        <item> "Plan de estudios"  </item>
+        <item> "Abrazadera"  </item>
+        <item> "Infracción"  </item>
+        <item> "Saquear"  </item>
+        <item> "Específicamente"  </item>
+        <item> "Incandescente"  </item>
+        <item> "Filamento"  </item>
+        <item> "Transpiración"  </item>
+        <item> "Adagio"  </item>
+        <item> "Aviación"  </item>
+        <item> "Inflexibilidad"  </item>
+        <item> "Dispar"  </item>
+        <item> "Indispensable"  </item>
+        <item> "Inexplicable"  </item>
+        <item> "Culminación"  </item>
+
+
+
+    </string-array>
+
+
+
+
+
+
+
+</resources>

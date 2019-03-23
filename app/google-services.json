@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "316697934605",
+    "firebase_url": "https://last-release-spanish-vocabular.firebaseio.com",
+    "project_id": "last-release-spanish-vocabular",
+    "storage_bucket": "last-release-spanish-vocabular.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316697934605:android:c8f34afb2012ef0d",
+        "android_client_info": {
+          "package_name": "com.fortitude.shamsulkarim.ieltsfordory"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyHgjFVe-TdCiOg-yqcBUV1_SYFlkQkzc"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
