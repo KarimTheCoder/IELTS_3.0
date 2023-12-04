@@ -5,8 +5,8 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.graphics.Typeface;
 import android.speech.tts.TextToSpeech;
-import android.support.v7.widget.CardView;
-import android.support.v7.widget.RecyclerView;
+import androidx.cardview.widget.CardView;
+import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -14,12 +14,11 @@ import android.widget.Filter;
 import android.widget.Filterable;
 import android.widget.TextView;
 
-import com.fortitude.shamsulkarim.ieltsfordory.CustomFilter;
 import com.fortitude.shamsulkarim.ieltsfordory.CustomFilterIntermediate;
 import com.fortitude.shamsulkarim.ieltsfordory.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.Word;
-import com.google.android.gms.ads.NativeExpressAdView;
+
 
 import java.util.ArrayList;
 import java.util.List;
@@ -201,21 +200,21 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
 
                 default:
 
-                NativeExpressAdViewHolder nativeExpressHolder =
-                        (NativeExpressAdViewHolder) holder;
-                NativeExpressAdView adView =
-                        (NativeExpressAdView) words.get(position);
-                ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
-
-                if (adCardView.getChildCount() > 0) {
-                    adCardView.removeAllViews();
-                }
-                if (adView.getParent() != null) {
-                    ((ViewGroup) adView.getParent()).removeView(adView);
-                }
-
-                // Add the Native Express ad to the native express ad view.
-                adCardView.addView(adView);
+//                NativeExpressAdViewHolder nativeExpressHolder =
+//                        (NativeExpressAdViewHolder) holder;
+//                NativeExpressAdView adView =
+//                        (NativeExpressAdView) words.get(position);
+//                ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
+//
+//                if (adCardView.getChildCount() > 0) {
+//                    adCardView.removeAllViews();
+//                }
+//                if (adView.getParent() != null) {
+//                    ((ViewGroup) adView.getParent()).removeView(adView);
+//                }
+//
+//                // Add the Native Express ad to the native express ad view.
+//                adCardView.addView(adView);
 
 
         }

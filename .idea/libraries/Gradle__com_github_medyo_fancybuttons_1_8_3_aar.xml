@@ -1,11 +1,13 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.medyo:fancybuttons:1.8.3@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fancybuttons-1.8.3.aar/d3e59219a8b122a09b5d7b459f624ceb/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fancybuttons-1.8.3.aar/d3e59219a8b122a09b5d7b459f624ceb/res" />
-      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fancybuttons-1.8.3.aar/d3e59219a8b122a09b5d7b459f624ceb/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/d6b3e43c761da2fa00db110fdb6c2b06/transformed/jetified-fancybuttons-1.8.3/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/d6b3e43c761da2fa00db110fdb6c2b06/transformed/jetified-fancybuttons-1.8.3/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-3/d6b3e43c761da2fa00db110fdb6c2b06/transformed/jetified-fancybuttons-1.8.3/res" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.medyo/fancybuttons/1.8.3/e8f423b5ee26175fcb1edf7242a148884029e260/fancybuttons-1.8.3-javadoc.jar!/" />
+    </JAVADOC>
     <SOURCES>
       <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.medyo/fancybuttons/1.8.3/c77da8ff84f16bcc332314afe987a4c93b70a4e6/fancybuttons-1.8.3-sources.jar!/" />
     </SOURCES>

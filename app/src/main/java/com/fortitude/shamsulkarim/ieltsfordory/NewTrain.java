@@ -8,11 +8,11 @@ import android.content.pm.ActivityInfo;
 import android.media.MediaPlayer;
 import android.os.Handler;
 import android.speech.tts.TextToSpeech;
-import android.support.v7.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
-import android.support.v7.widget.CardView;
-import android.support.v7.widget.LinearLayoutManager;
-import android.support.v7.widget.RecyclerView;
+import androidx.cardview.widget.CardView;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 import android.util.DisplayMetrics;
 import android.view.View;
 import android.view.Window;
@@ -22,14 +22,10 @@ import android.view.animation.AnticipateOvershootInterpolator;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewTrainRecyclerView;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.muddzdev.styleabletoastlibrary.StyleableToast;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
 import java.util.ArrayList;
@@ -77,7 +73,7 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
     boolean progress = false;
     int totalMistakeCount, totalCorrects;
     boolean soundState = true;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
+
     int cb;
     boolean isAdShown1 = false;
 
@@ -124,9 +120,9 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         }
 
 //        //ADS
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
+//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
+//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
+//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
 
@@ -1148,24 +1144,24 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
     private Boolean showInterstitialAd(Boolean isAdShown){
 
-        if(mPublisherInterstitialAd.isLoaded()){
-
-
-
-            if( isAdShown == false){
-
-                if( cb != 1){
-
-                    mPublisherInterstitialAd.show();
-                }
-
-
-
-                isAdShown = true;
-            }
-
-
-        }
+//        if(mPublisherInterstitialAd.isLoaded()){
+//
+//
+//
+//            if( isAdShown == false){
+//
+//                if( cb != 1){
+//
+//                    mPublisherInterstitialAd.show();
+//                }
+//
+//
+//
+//                isAdShown = true;
+//            }
+//
+//
+//        }
         return isAdShown;
     }
 

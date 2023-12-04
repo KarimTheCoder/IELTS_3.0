@@ -6,12 +6,12 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
-import android.support.annotation.Nullable;
-import android.support.v4.app.Fragment;
-import android.support.v7.app.AppCompatActivity;
-import android.support.v7.widget.LinearLayoutManager;
-import android.support.v7.widget.RecyclerView;
-import android.support.v7.widget.Toolbar;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+import androidx.appcompat.widget.Toolbar;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -26,12 +26,8 @@ import android.widget.Toast;
 import com.arlib.floatingsearchview.FloatingSearchView;
 import com.fortitude.shamsulkarim.ieltsfordory.Practice.Practice;
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.Fab;
-import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.IntermediateAdapter;
-import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.advanceAdapter;
-import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.AdRequest;
-import com.google.android.gms.ads.AdSize;
-import com.google.android.gms.ads.NativeExpressAdView;
+
+
 import com.gordonwong.materialsheetfab.MaterialSheetFab;
 
 import java.util.ArrayList;
@@ -768,14 +764,14 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
                 final float scale = LearnedWords.this.getResources().getDisplayMetrics().density;
                 // Set the ad size and ad unit ID for each Native Express ad in the items list.
                 for (int i = 0; i <= words.size(); i += 12) {
-                    final NativeExpressAdView adView =
-                            (NativeExpressAdView) words.get(i);
-                    final RelativeLayout cardView = (RelativeLayout) getView().findViewById(R.id.ad_view_container);
-                    final int adWidth = cardView.getWidth() - cardView.getPaddingLeft()
-                            - cardView.getPaddingRight();
-                    AdSize adSize = new AdSize((int) (adWidth / scale), 80);
-                    adView.setAdSize(adSize);
-                    adView.setAdUnitId("ca-app-pub-7815894766256601/9351876774");
+//                    final NativeExpressAdView adView =
+//                            (NativeExpressAdView) words.get(i);
+//                    final RelativeLayout cardView = (RelativeLayout) getView().findViewById(R.id.ad_view_container);
+//                    final int adWidth = cardView.getWidth() - cardView.getPaddingLeft()
+//                            - cardView.getPaddingRight();
+//                    AdSize adSize = new AdSize((int) (adWidth / scale), 80);
+//                    adView.setAdSize(adSize);
+//                    adView.setAdUnitId("ca-app-pub-7815894766256601/9351876774");
                 }
 
                 // Load the first Native Express ad in the items list.
@@ -789,48 +785,48 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         if (index >= words.size()) {
             return;
         }
-
-        Object item = words.get(index);
-        if (!(item instanceof NativeExpressAdView)) {
-            throw new ClassCastException("Expected item at index " + index + " to be a Native"
-                    + " Express ad.");
-        }
-
-        final NativeExpressAdView adView = (NativeExpressAdView) item;
-
-        // Set an AdListener on the NativeExpressAdView to wait for the previous Native Express ad
-        // to finish loading before loading the next ad in the items list.
-        adView.setAdListener(new AdListener() {
-            @Override
-            public void onAdLoaded() {
-                super.onAdLoaded();
-                // The previous Native Express ad loaded successfully, call this method again to
-                // load the next ad in the items list.
-                loadNativeExpressAd(index + 12);
-            }
-
-            @Override
-            public void onAdFailedToLoad(int errorCode) {
-                // The previous Native Express ad failed to load. Call this method again to load
-                // the next ad in the items list.
-                Log.e("MainActivity", "The previous Native Express ad failed to load. Attempting to"
-                        + " load the next Native Express ad in the items list.");
-                loadNativeExpressAd(index + 12);
-            }
-        });
-
-        // Load the Native Express ad.
-        adView.loadAd(new AdRequest.Builder().build());
+//
+//        Object item = words.get(index);
+//        if (!(item instanceof NativeExpressAdView)) {
+//            throw new ClassCastException("Expected item at index " + index + " to be a Native"
+//                    + " Express ad.");
+//        }
+//
+//        final NativeExpressAdView adView = (NativeExpressAdView) item;
+//
+//        // Set an AdListener on the NativeExpressAdView to wait for the previous Native Express ad
+//        // to finish loading before loading the next ad in the items list.
+//        adView.setAdListener(new AdListener() {
+//            @Override
+//            public void onAdLoaded() {
+//                super.onAdLoaded();
+//                // The previous Native Express ad loaded successfully, call this method again to
+//                // load the next ad in the items list.
+//                loadNativeExpressAd(index + 12);
+//            }
+//
+//            @Override
+//            public void onAdFailedToLoad(int errorCode) {
+//                // The previous Native Express ad failed to load. Call this method again to load
+//                // the next ad in the items list.
+//                Log.e("MainActivity", "The previous Native Express ad failed to load. Attempting to"
+//                        + " load the next Native Express ad in the items list.");
+//                loadNativeExpressAd(index + 12);
+//            }
+//        });
+//
+//        // Load the Native Express ad.
+//        adView.loadAd(new AdRequest.Builder().build());
     }
 
     private void addNativeExpressAds() {
 
         // Loop through the items array and place a new Native Express ad in every ith position in
         // the items List.
-        for (int i = 0; i <= words.size(); i += 12) {
-            final NativeExpressAdView adView = new NativeExpressAdView(getContext());
-            words.add(i, adView);
-        }
+//        for (int i = 0; i <= words.size(); i += 12) {
+//            final NativeExpressAdView adView = new NativeExpressAdView(getContext());
+//            words.add(i, adView);
+//        }
     }
 
 
