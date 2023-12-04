@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.ganfra:material-spinner:1.1.1@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/d1ff235f2b4a9ab7f895dab682e8ccd5/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/d1ff235f2b4a9ab7f895dab682e8ccd5/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/05c73f6581a57c8089120c086393a953/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/05c73f6581a57c8089120c086393a953/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/05c73f6581a57c8089120c086393a953/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.zurche:plain-pie:v0.2.4@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/plain-pie-v0.2.4.aar/6f077798b19adf3fde74d919412bf621/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/plain-pie-v0.2.4.aar/6f077798b19adf3fde74d919412bf621/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/plain-pie-v0.2.4.aar/a9580eeb4c172e26bbd26290d04200ef/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/plain-pie-v0.2.4.aar/a9580eeb4c172e26bbd26290d04200ef/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/plain-pie-v0.2.4.aar/a9580eeb4c172e26bbd26290d04200ef/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

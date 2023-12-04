@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.akexorcist:RoundCornerProgressBar:2.0.3@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/RoundCornerProgressBar-2.0.3.aar/a898bbbf1b3cc934fde641d56ce25cab/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/RoundCornerProgressBar-2.0.3.aar/a898bbbf1b3cc934fde641d56ce25cab/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/RoundCornerProgressBar-2.0.3.aar/6c4915895aaa9ff2d3f056550d1afc84/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/RoundCornerProgressBar-2.0.3.aar/6c4915895aaa9ff2d3f056550d1afc84/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/RoundCornerProgressBar-2.0.3.aar/6c4915895aaa9ff2d3f056550d1afc84/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

@@ -1,11 +1,11 @@
 <component name="libraryTable">
   <library name="Gradle: de.cketti.mailto:email-intent-builder:1.0.0@aar">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/01ca1537dc3e2bf3a0fdb53b7fbbeaa2/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/655e2cd62b4bd49600bace82ca8ab981/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/01ca1537dc3e2bf3a0fdb53b7fbbeaa2/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/01ca1537dc3e2bf3a0fdb53b7fbbeaa2/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/655e2cd62b4bd49600bace82ca8ab981/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/email-intent-builder-1.0.0.aar/655e2cd62b4bd49600bace82ca8ab981/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

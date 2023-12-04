@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.clans:fab:1.6.4@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/496ac31694997bc84cd0c27ea6181b83/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/496ac31694997bc84cd0c27ea6181b83/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/cebf231a6841a2e3c4056c4f3754e45a/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/cebf231a6841a2e3c4056c4f3754e45a/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/cebf231a6841a2e3c4056c4f3754e45a/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

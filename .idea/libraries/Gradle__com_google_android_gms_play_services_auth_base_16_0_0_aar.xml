@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.google.android.gms:play-services-auth-base:16.0.0@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/play-services-auth-base-16.0.0.aar/f84bf6a0d8a3ac187946543205b85c0b/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/play-services-auth-base-16.0.0.aar/f84bf6a0d8a3ac187946543205b85c0b/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/play-services-auth-base-16.0.0.aar/99fa3a687578d3c1bd7f826df1e0c88f/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/play-services-auth-base-16.0.0.aar/99fa3a687578d3c1bd7f826df1e0c88f/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

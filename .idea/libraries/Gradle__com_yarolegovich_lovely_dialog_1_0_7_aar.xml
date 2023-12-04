@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.yarolegovich:lovely-dialog:1.0.7@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/lovely-dialog-1.0.7.aar/8476207218176f3e9f490db148197cd1/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/lovely-dialog-1.0.7.aar/8476207218176f3e9f490db148197cd1/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/lovely-dialog-1.0.7.aar/b190ce640793234437b30e0995f1c673/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/lovely-dialog-1.0.7.aar/b190ce640793234437b30e0995f1c673/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/lovely-dialog-1.0.7.aar/b190ce640793234437b30e0995f1c673/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

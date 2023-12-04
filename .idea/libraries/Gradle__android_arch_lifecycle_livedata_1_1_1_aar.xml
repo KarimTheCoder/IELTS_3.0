@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: android.arch.lifecycle:livedata:1.1.1@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/livedata-1.1.1.aar/94d32eb1094f623330dcd0cf78f35a6c/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/livedata-1.1.1.aar/94d32eb1094f623330dcd0cf78f35a6c/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/livedata-1.1.1.aar/d2457a381ceaa4e533676b08b1b5a099/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/livedata-1.1.1.aar/d2457a381ceaa4e533676b08b1b5a099/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

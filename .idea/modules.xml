@@ -2,8 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/IELTS 3.0.iml" filepath="$PROJECT_DIR$/IELTS 3.0.iml" />
-      <module fileurl="file://$PROJECT_DIR$/app/app.iml" filepath="$PROJECT_DIR$/app/app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/IELTS.iml" filepath="$PROJECT_DIR$/.idea/modules/IELTS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/IELTS.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/IELTS.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/IELTS.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/IELTS.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/IELTS.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/IELTS.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/IELTS.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/IELTS.app.unitTest.iml" />
     </modules>
   </component>
 </project>

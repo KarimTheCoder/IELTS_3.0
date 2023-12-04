@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.muddzdev:styleabletoast:1.0.9@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/ae126f046ebc2be1cffdc7926fc03a3d/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/ae126f046ebc2be1cffdc7926fc03a3d/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/7cbd8e3be66d124b7e6970b2f16bc946/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/7cbd8e3be66d124b7e6970b2f16bc946/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/7cbd8e3be66d124b7e6970b2f16bc946/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

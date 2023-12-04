@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.google.firebase:firebase-auth-interop:16.0.1@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-auth-interop-16.0.1.aar/3b0a24b591a4dbcb19e4453908e3c924/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-auth-interop-16.0.1.aar/3b0a24b591a4dbcb19e4453908e3c924/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/firebase-auth-interop-16.0.1.aar/549e2abf78b68c1d4ec6ec9c6a7de899/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/firebase-auth-interop-16.0.1.aar/549e2abf78b68c1d4ec6ec9c6a7de899/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

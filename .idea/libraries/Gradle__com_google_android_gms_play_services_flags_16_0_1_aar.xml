@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.google.android.gms:play-services-flags:16.0.1@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/play-services-flags-16.0.1.aar/80c922491ca1fa17cb11d20c82aa6ec7/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/play-services-flags-16.0.1.aar/80c922491ca1fa17cb11d20c82aa6ec7/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/play-services-flags-16.0.1.aar/9420c05625914179b269ed8f9732657d/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/play-services-flags-16.0.1.aar/9420c05625914179b269ed8f9732657d/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: android.arch.core:runtime:1.1.1@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/runtime-1.1.1.aar/941e890ce85ec2ef9db0b13d6ee5009b/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/runtime-1.1.1.aar/941e890ce85ec2ef9db0b13d6ee5009b/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/runtime-1.1.1.aar/3a77413acf872d0a60ad94354c80d25c/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/runtime-1.1.1.aar/3a77413acf872d0a60ad94354c80d25c/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

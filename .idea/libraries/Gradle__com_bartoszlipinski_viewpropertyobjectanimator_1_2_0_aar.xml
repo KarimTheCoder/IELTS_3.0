@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.bartoszlipinski:viewpropertyobjectanimator:1.2.0@aar">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/viewpropertyobjectanimator-1.2.0.aar/6f7f8326ac62211295e72b942470f179/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/viewpropertyobjectanimator-1.2.0.aar/6f7f8326ac62211295e72b942470f179/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/viewpropertyobjectanimator-1.2.0.aar/580b5f5135eeeccc7d805722c5accb51/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/viewpropertyobjectanimator-1.2.0.aar/580b5f5135eeeccc7d805722c5accb51/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/viewpropertyobjectanimator-1.2.0.aar/580b5f5135eeeccc7d805722c5accb51/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.crashlytics.sdk.android:crashlytics-core:2.6.8@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/crashlytics-core-2.6.8.aar/a603bd58c1a1eb30a51aef600a2ef234/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/crashlytics-core-2.6.8.aar/a603bd58c1a1eb30a51aef600a2ef234/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/crashlytics-core-2.6.8.aar/0af840277b139e7bbb0a91b65cede89f/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/crashlytics-core-2.6.8.aar/0af840277b139e7bbb0a91b65cede89f/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

@@ -1,8 +1,9 @@
 <component name="libraryTable">
   <library name="Gradle: com.kyleduo.switchbutton:library:1.4.6@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/1d90a964f6119bedaacaf2412e199a91/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/1d90a964f6119bedaacaf2412e199a91/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/617fe9c564694309ca9f3d84c01937d9/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/617fe9c564694309ca9f3d84c01937d9/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/617fe9c564694309ca9f3d84c01937d9/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

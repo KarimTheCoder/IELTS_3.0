@@ -1,8 +1,8 @@
 <component name="libraryTable">
   <library name="Gradle: com.android.support:slidingpanelayout:28.0.0@aar">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/slidingpanelayout-28.0.0.aar/9615c001f1b3707c1df4164d4736bcbf/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/slidingpanelayout-28.0.0.aar/9615c001f1b3707c1df4164d4736bcbf/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/slidingpanelayout-28.0.0.aar/7729aff27adc481623fdc56a9009db45/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/slidingpanelayout-28.0.0.aar/7729aff27adc481623fdc56a9009db45/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

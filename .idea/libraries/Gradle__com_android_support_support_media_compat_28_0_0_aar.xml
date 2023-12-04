@@ -1,11 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: com.android.support:support-media-compat:28.0.0@aar">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/df5b9a9a1a3cf8bdbc9f41958b5ee8cc/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/8b8fe2dc8595446c6838e6ea21a71fd2/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/df5b9a9a1a3cf8bdbc9f41958b5ee8cc/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/df5b9a9a1a3cf8bdbc9f41958b5ee8cc/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/8b8fe2dc8595446c6838e6ea21a71fd2/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/8b8fe2dc8595446c6838e6ea21a71fd2/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-1/files-1.1/support-media-compat-28.0.0.aar/8b8fe2dc8595446c6838e6ea21a71fd2/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
