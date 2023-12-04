@@ -6,16 +6,15 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.database.Cursor;
-import android.graphics.Color;
 import android.graphics.Typeface;
 import android.media.MediaPlayer;
 import android.os.Handler;
 import android.speech.tts.TextToSpeech;
-import android.support.v7.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
-import android.support.v7.widget.CardView;
-import android.support.v7.widget.LinearLayoutManager;
-import android.support.v7.widget.RecyclerView;
+import androidx.cardview.widget.CardView;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 import android.util.DisplayMetrics;
 import android.view.View;
 import android.view.Window;
@@ -23,25 +22,17 @@ import android.view.WindowManager;
 import android.view.animation.AccelerateDecelerateInterpolator;
 import android.view.animation.AnticipateOvershootInterpolator;
 import android.view.animation.DecelerateInterpolator;
-import android.widget.ImageView;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.AdvancedWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.BeginnerWordDatabase;
-import com.fortitude.shamsulkarim.ieltsfordory.FavoriteWords;
 import com.fortitude.shamsulkarim.ieltsfordory.IntermediatewordDatabase;
-import com.fortitude.shamsulkarim.ieltsfordory.LearnedWords;
 import com.fortitude.shamsulkarim.ieltsfordory.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
-import com.fortitude.shamsulkarim.ieltsfordory.TrainFinishedActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.Word;
 import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewTrainRecyclerView;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
 import com.muddzdev.styleabletoastlibrary.StyleableToast;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
 
@@ -97,7 +88,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
     // DATABASE
     private List<String> bWord,aWord,iWord;
     private List<Integer> bWordDatabasePosition, aWordDatabasePosition, iWordDatabasePosition;
-    private PublisherInterstitialAd mPublisherInterstitialAd;
     private boolean isAdShown1 = false;
     //----------------------
 
@@ -149,10 +139,10 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
             mistakeCollector[i] = 0;
 
         }
-
-        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
-        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
+//
+//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
+//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
+//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
 
@@ -1214,24 +1204,24 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
     private Boolean showInterstitialAd(Boolean isAdShown){
 
-        if(mPublisherInterstitialAd.isLoaded()){
-
-
-
-            if( isAdShown == false){
-
-                if( cb != 1){
-
-                    mPublisherInterstitialAd.show();
-                }
-
-
-
-                isAdShown = true;
-            }
-
-
-        }
+//        if(mPublisherInterstitialAd.isLoaded()){
+//
+//
+//
+//            if( isAdShown == false){
+//
+//                if( cb != 1){
+//
+//                    mPublisherInterstitialAd.show();
+//                }
+//
+//
+//
+//                isAdShown = true;
+//            }
+//
+//
+//        }
         return isAdShown;
     }
 }

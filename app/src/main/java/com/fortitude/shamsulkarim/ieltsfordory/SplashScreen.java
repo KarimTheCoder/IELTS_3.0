@@ -3,22 +3,11 @@ package com.fortitude.shamsulkarim.ieltsfordory;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.graphics.Typeface;
 import android.os.Handler;
-import android.support.v7.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.view.Window;
 import android.view.WindowManager;
-import android.widget.TextView;
-import android.widget.Toast;
-
-import com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.LanguageAdapter;
-import com.google.android.gms.ads.AdListener;
-import com.google.android.gms.ads.doubleclick.PublisherAdRequest;
-import com.google.android.gms.ads.doubleclick.PublisherInterstitialAd;
-
-import java.util.ArrayList;
-import java.util.List;
 
 public class SplashScreen extends AppCompatActivity {
 

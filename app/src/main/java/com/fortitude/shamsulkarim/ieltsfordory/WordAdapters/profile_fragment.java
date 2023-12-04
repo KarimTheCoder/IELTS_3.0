@@ -3,24 +3,20 @@ package com.fortitude.shamsulkarim.ieltsfordory.WordAdapters;
 
 
 import android.annotation.TargetApi;
-import android.app.Activity;
 import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
-import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
-import android.os.Handler;
-import android.support.design.widget.CollapsingToolbarLayout;
 
 
-import android.support.v4.app.Fragment;
-import android.support.v7.app.AppCompatActivity;
-import android.support.v7.widget.SwitchCompat;
-import android.support.v7.widget.Toolbar;
+import androidx.fragment.app.Fragment;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.SwitchCompat;
+import androidx.appcompat.widget.Toolbar;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.Menu;
@@ -36,14 +32,11 @@ import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.AdvancedWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.BeginnerWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.IntermediatewordDatabase;
-import com.fortitude.shamsulkarim.ieltsfordory.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.notification.AlarmReceiver;
 import com.fortitude.shamsulkarim.ieltsfordory.notification.LocalData;
 import com.fortitude.shamsulkarim.ieltsfordory.notification.NotificationScheduler;
 
-
-import org.w3c.dom.Text;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -110,10 +103,10 @@ public class profile_fragment extends Fragment implements View.OnClickListener {
 
         if(!sp.contains("defaultAlarm")){
 
-            reminderSwitch.setChecked(true);
-            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
-            tvTime.setText(getFormatedTime(hour, min));
-            setReminder.setAlpha(1f);
+//            reminderSwitch.setChecked(true);
+//            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
+//            tvTime.setText(getFormatedTime(hour, min));
+//            setReminder.setAlpha(1f);
         }
 
 
@@ -202,39 +195,27 @@ public class profile_fragment extends Fragment implements View.OnClickListener {
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
 
+        int itemId = item.getItemId();
 
-        switch (item.getItemId()){
-
-            case R.id.profile_menu_settings:
-
-                try{
-
-                    getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
-
-                }catch (NullPointerException i){
-
-                }
-
-
-                break;
-            case R.id.menu_item_rate:
-
-                Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.ieltsfordory");
-                Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
-                this.startActivity(rateApp);
-
-                break;
-            case R.id.menu_item_share:
-
-                Intent sharingIntent = new Intent(android.content.Intent.ACTION_SEND);
-                sharingIntent.setType("text/plain");
-                String shareBodyText = "https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.ieltsfordory";
-                sharingIntent.putExtra(android.content.Intent.EXTRA_SUBJECT,"Learn vocabulary using this app");
-                sharingIntent.putExtra(android.content.Intent.EXTRA_TEXT, shareBodyText);
-                startActivity(Intent.createChooser(sharingIntent, "Shearing Option"));
-                return true;
+        if (itemId == R.id.profile_menu_settings) {
+            try {
+                getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
+            } catch (NullPointerException i) {
+                // Handle NullPointerException
+            }
+        } else if (itemId == R.id.menu_item_rate) {
+            Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.ieltsfordory");
+            Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
+            this.startActivity(rateApp);
+        } else if (itemId == R.id.menu_item_share) {
+            Intent sharingIntent = new Intent(android.content.Intent.ACTION_SEND);
+            sharingIntent.setType("text/plain");
+            String shareBodyText = "https://play.google.com/store/apps/details?id=com.fortitude.shamsulkarim.ieltsfordory";
+            sharingIntent.putExtra(android.content.Intent.EXTRA_SUBJECT, "Learn vocabulary using this app");
+            sharingIntent.putExtra(android.content.Intent.EXTRA_TEXT, shareBodyText);
+            startActivity(Intent.createChooser(sharingIntent, "Sharing Option"));
+            return true;
         }
-
 
         return super.onOptionsItemSelected(item);
 
