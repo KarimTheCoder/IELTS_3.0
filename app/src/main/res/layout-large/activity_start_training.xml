@@ -8,7 +8,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.StartTrainingActivity"
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.train.StartTrainingActivity"
     >
 
 
@@ -25,36 +25,38 @@
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent">
+            android:layout_height="wrap_content">
 
             <androidx.appcompat.widget.Toolbar
                 android:id="@+id/start_training_toolbar"
-                android:background="#fff"
-                app:titleTextColor="@color/lowColor"
-                app:title="Beginner"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"></androidx.appcompat.widget.Toolbar>
+                android:layout_height="wrap_content"
+                android:background="#fff"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:title="Beginner"
+                app:titleTextColor="@color/lowColor" />
 
 
             <View
-                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@drawable/dropshadow"
-                ></View>
+                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"></View>
 
             <androidx.cardview.widget.CardView
-                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"
                 android:id="@+id/status_card"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
                 android:layout_marginTop="8dp"
                 android:layout_marginRight="8dp"
-                android:layout_marginLeft="8dp"
-
-
                 app:cardBackgroundColor="#fff"
+
+
                 app:cardCornerRadius="5dp"
+                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"
 
 
                 >
@@ -68,12 +70,12 @@
                         android:id="@+id/textView27"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginEnd="16dp"
-                        android:layout_marginLeft="16dp"
-                        android:layout_marginRight="16dp"
-
                         android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
                         android:layout_marginTop="16dp"
+
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
                         android:fontFamily="@font/productbold"
                         android:text="Progress in this section"
                         android:textColor="@color/topColor"
@@ -86,8 +88,8 @@
                         android:id="@+id/start_training_learned_word_text"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginLeft="0dp"
                         android:layout_marginStart="0dp"
+                        android:layout_marginLeft="0dp"
                         android:fontFamily="@font/productreg"
                         android:text="50 words learned"
                         android:textColor="@color/lowColor"
@@ -99,8 +101,8 @@
                         android:id="@+id/start_training_left_word_text"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginLeft="0dp"
                         android:layout_marginStart="0dp"
+                        android:layout_marginLeft="0dp"
                         android:fontFamily="@font/productreg"
                         android:text="50 words learned"
                         android:textColor="@color/lowColor"
@@ -113,12 +115,12 @@
                         android:id="@+id/start_training_progress"
                         android:layout_width="0dp"
                         android:layout_height="40dp"
-                        android:layout_marginBottom="16dp"
-                        android:layout_marginEnd="16dp"
-                        android:layout_marginLeft="16dp"
-                        android:layout_marginRight="16dp"
                         android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginRight="16dp"
+                        android:layout_marginBottom="16dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toEndOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
@@ -132,12 +134,11 @@
             </androidx.cardview.widget.CardView>
 
 
-
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="350dp"
-                android:layout_marginRight="0dp"
                 android:layout_marginLeft="0dp"
+                android:layout_marginRight="0dp"
                 android:orientation="vertical"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -148,11 +149,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="130dp"
 
-                    android:layout_marginBottom="8dp"
-
                     android:layout_marginLeft="8dp"
-                    android:layout_marginRight="8dp"
+
                     android:layout_marginTop="5dp"
+                    android:layout_marginRight="8dp"
+                    android:layout_marginBottom="8dp"
                     android:elevation="5dp"
                     app:cardBackgroundColor="@color/cardBackgroudDark"
                     app:cardCornerRadius="10dp">
@@ -179,8 +180,8 @@
                             android:id="@+id/go_pro_text"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginLeft="16dp"
                             android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
 
                             android:layout_marginTop="8dp"
                             android:fontFamily="@font/productbold"
@@ -194,8 +195,8 @@
                             android:id="@+id/go_pro_sub"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginLeft="16dp"
                             android:layout_marginStart="16dp"
+                            android:layout_marginLeft="16dp"
                             android:fontFamily="@font/productreg"
                             android:text="@string/buyappfeatures"
                             android:textColor="#fff"
@@ -203,24 +204,22 @@
                             app:layout_constraintTop_toBottomOf="@+id/go_pro_text" />
 
 
-
-
-
                     </androidx.constraintlayout.widget.ConstraintLayout>
 
                 </androidx.cardview.widget.CardView>
+
                 <androidx.cardview.widget.CardView
-                    android:visibility="invisible"
                     android:id="@+id/fund_card"
                     android:layout_width="match_parent"
                     android:layout_height="70dp"
-
-                    android:layout_marginBottom="5dp"
-
                     android:layout_marginLeft="8dp"
-                    android:layout_marginRight="8dp"
+
                     android:layout_marginTop="0dp"
+
+                    android:layout_marginRight="8dp"
+                    android:layout_marginBottom="5dp"
                     android:elevation="5dp"
+                    android:visibility="invisible"
                     app:cardBackgroundColor="@color/cardBackgroudDark"
                     app:cardCornerRadius="10dp">
 
@@ -231,10 +230,10 @@
 
 
                         <ImageView
-                            android:alpha="0.3"
                             android:id="@+id/imageView2"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
+                            android:alpha="0.3"
 
                             android:scaleType="centerCrop"
                             android:src="@drawable/remove_ads_image"
@@ -247,11 +246,11 @@
                             android:id="@+id/fund_text"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginBottom="8dp"
+                            android:layout_marginStart="16dp"
 
                             android:layout_marginLeft="16dp"
-                            android:layout_marginStart="16dp"
                             android:layout_marginTop="8dp"
+                            android:layout_marginBottom="8dp"
                             android:fontFamily="@font/productbold"
                             android:text="Remove Ads"
                             android:textColor="#fff"
@@ -259,9 +258,6 @@
                             app:layout_constraintBottom_toBottomOf="parent"
                             app:layout_constraintStart_toStartOf="parent"
                             app:layout_constraintTop_toTopOf="parent" />
-
-
-
 
 
                     </androidx.constraintlayout.widget.ConstraintLayout>

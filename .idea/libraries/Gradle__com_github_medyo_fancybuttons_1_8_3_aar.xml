@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.github.medyo:fancybuttons:1.8.3@aar">
+  <library name="Gradle: com.github.medyo:fancybuttons:1.8.3@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/d6b3e43c761da2fa00db110fdb6c2b06/transformed/jetified-fancybuttons-1.8.3/AndroidManifest.xml" />
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/d6b3e43c761da2fa00db110fdb6c2b06/transformed/jetified-fancybuttons-1.8.3/jars/classes.jar!/" />

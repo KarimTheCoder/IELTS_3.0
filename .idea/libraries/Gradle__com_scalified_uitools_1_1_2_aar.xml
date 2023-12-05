@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.scalified:uitools:1.1.2@aar">
+  <library name="Gradle: com.scalified:uitools:1.1.2@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/a02210a62df79abfd92d96b88ff8cbc9/transformed/jetified-uitools-1.1.2/AndroidManifest.xml" />
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/a02210a62df79abfd92d96b88ff8cbc9/transformed/jetified-uitools-1.1.2/jars/classes.jar!/" />

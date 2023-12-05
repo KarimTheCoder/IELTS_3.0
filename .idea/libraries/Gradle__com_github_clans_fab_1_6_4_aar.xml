@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.github.clans:fab:1.6.4@aar">
+  <library name="Gradle: com.github.clans:fab:1.6.4@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/d1c93bdee779bf54cd28346162ff03be/transformed/jetified-fab-1.6.4/AndroidManifest.xml" />
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/d1c93bdee779bf54cd28346162ff03be/transformed/jetified-fab-1.6.4/res" />

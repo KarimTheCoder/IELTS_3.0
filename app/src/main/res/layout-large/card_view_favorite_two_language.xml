@@ -41,7 +41,9 @@
                     android:layout_height="1dp"
                     android:background="@color/lowColor"
                     app:layout_constraintBottom_toBottomOf="parent"
-                    ></View>
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    />
 
 
                 <TextView

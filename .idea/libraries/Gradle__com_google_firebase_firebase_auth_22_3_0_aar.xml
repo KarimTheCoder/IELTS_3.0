@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.google.firebase:firebase-auth:22.3.0@aar">
+  <library name="Gradle: com.google.firebase:firebase-auth:22.3.0@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/16d6556f875c5bbf5646ecab091e24b5/transformed/jetified-firebase-auth-22.3.0/jars/classes.jar!/" />
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/16d6556f875c5bbf5646ecab091e24b5/transformed/jetified-firebase-auth-22.3.0/AndroidManifest.xml" />

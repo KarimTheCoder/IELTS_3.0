@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.muddzdev:styleabletoast:1.0.9@aar">
+  <library name="Gradle: com.muddzdev:styleabletoast:1.0.9@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/431c56bbb030d5d7c32c2fe158947e7e/transformed/jetified-styleabletoast-1.0.9/res" />
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/431c56bbb030d5d7c32c2fe158947e7e/transformed/jetified-styleabletoast-1.0.9/jars/classes.jar!/" />

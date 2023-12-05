@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/colorPrimary"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ChooseLanguageActivity">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.initial.ChooseLanguageActivity">
 
     <TextView
         android:id="@+id/textView6"
@@ -81,7 +81,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintLeft_toLeftOf="parent"
         app:layout_constraintRight_toRightOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/view12"
         fancy:fb_borderColor="@color/colorPrimary"
         fancy:fb_borderWidth="2dp"
         fancy:fb_defaultColor="#fff"

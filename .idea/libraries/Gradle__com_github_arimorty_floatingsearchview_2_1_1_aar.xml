@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.github.arimorty:floatingsearchview:2.1.1@aar">
+  <library name="Gradle: com.github.arimorty:floatingsearchview:2.1.1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/55987acb07b3339c44c7e76021712579/transformed/jetified-floatingsearchview-2.1.1/annotations.zip!/" />
     </ANNOTATIONS>

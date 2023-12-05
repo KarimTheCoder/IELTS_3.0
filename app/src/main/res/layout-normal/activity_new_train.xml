@@ -6,13 +6,16 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/grey"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.NewTrain">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.train.NewTrain">
 
 
     <View
         android:id="@+id/top_background"
         android:layout_width="match_parent"
         android:layout_height="160dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         android:background="@color/colorPrimary"></View>
 
 
@@ -215,7 +218,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -262,7 +265,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -309,7 +312,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 
@@ -356,7 +359,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="difficult to stand on, move on, or hold because of being smooth, wet, icy, etc "
                 android:textColor="@color/middleColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
         </RelativeLayout>
 

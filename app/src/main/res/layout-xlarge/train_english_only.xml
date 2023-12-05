@@ -111,7 +111,6 @@
 
 
                 android:layout_marginTop="16dp"
-                android:layout_toRightOf="@+id/english"
                 android:fontFamily="@font/productreg"
                 android:text="complete; including all or nearly all elements or aspects of something"
                 android:textColor="@color/middleColor"

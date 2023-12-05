@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: androidx.test:monitor:1.1.0@aar">
+  <library name="Gradle: androidx.test:monitor:1.1.0@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/003b8f0062e95770c84c727c92711ce6/transformed/monitor-1.1.0/AndroidManifest.xml" />
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/003b8f0062e95770c84c727c92711ce6/transformed/monitor-1.1.0/jars/classes.jar!/" />

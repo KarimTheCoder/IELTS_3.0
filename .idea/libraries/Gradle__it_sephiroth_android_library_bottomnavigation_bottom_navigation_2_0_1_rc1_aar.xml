@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: it.sephiroth.android.library.bottomnavigation:bottom-navigation:2.0.1-rc1@aar">
+  <library name="Gradle: it.sephiroth.android.library.bottomnavigation:bottom-navigation:2.0.1-rc1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/c49d81c534dc20ae8ac3d1aa69fc7b66/transformed/jetified-bottom-navigation-2.0.1-rc1/annotations.zip!/" />
     </ANNOTATIONS>

@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.getbase:floatingactionbutton:1.10.1@aar">
+  <library name="Gradle: com.getbase:floatingactionbutton:1.10.1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
       <root url="jar://$USER_HOME$/.gradle/caches/transforms-3/4aa8a0d749409ac262c956e8701c932a/transformed/jetified-floatingactionbutton-1.10.1/annotations.zip!/" />
     </ANNOTATIONS>

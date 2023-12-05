@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewSettingActivity">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity">
 
 
 
@@ -36,29 +36,30 @@
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="0dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginRight="0dp"
             android:layout_marginBottom="10dp"
             app:layout_constraintBottom_toTopOf="@+id/ns_save"
-            android:layout_marginRight="0dp"
-            app:layout_constraintRight_toRightOf="parent"
-            android:layout_marginLeft="0dp"
             app:layout_constraintLeft_toLeftOf="parent"
-            app:layout_constraintTop_toTopOf="@+id/view16"
-            android:layout_marginTop="0dp">
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/view16">
 
 
             <androidx.cardview.widget.CardView
 
-                app:cardBackgroundColor="@color/colorPrimary"
-                app:cardCornerRadius="5dp"
+                android:id="@+id/cardView"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginRight="8dp"
-                app:layout_constraintRight_toRightOf="parent"
                 android:layout_marginLeft="8dp"
-                app:layout_constraintLeft_toLeftOf="parent"
                 android:layout_marginTop="8dp"
-                android:id="@+id/cardView">
+                android:layout_marginRight="8dp"
+                app:cardBackgroundColor="@color/colorPrimary"
+                app:cardCornerRadius="5dp"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
 
                 <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
@@ -69,12 +70,12 @@
                         android:id="@+id/textView3"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="16dp"
+                        android:layout_marginStart="16dp"
                         android:layout_marginLeft="16dp"
 
-                        android:layout_marginRight="16dp"
-                        android:layout_marginStart="16dp"
                         android:layout_marginTop="16dp"
+                        android:layout_marginRight="16dp"
+                        android:layout_marginBottom="16dp"
                         android:fontFamily="@font/productbold"
                         android:text="Choose Second Language"
                         android:textColor="#fff"
@@ -86,10 +87,10 @@
                         android:id="@+id/choose_language_setting"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginLeft="0dp"
-                        android:layout_marginRight="0dp"
                         android:layout_marginTop="0dp"
+                        android:layout_marginRight="0dp"
+                        android:layout_marginBottom="8dp"
                         android:orientation="horizontal"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
@@ -99,93 +100,91 @@
                     </androidx.recyclerview.widget.RecyclerView>
 
 
+                    <!--<ImageView-->
+                    <!--android:layout_width="80dp"-->
+                    <!--android:layout_height="80dp"-->
+                    <!--android:src="@drawable/spanish_flag"-->
+                    <!--android:layout_marginTop="10dp"-->
+                    <!--app:layout_constraintTop_toBottomOf="@+id/view8"-->
+                    <!--app:layout_constraintRight_toLeftOf="@+id/view9"-->
+                    <!--android:layout_marginRight="16dp"-->
+                    <!--app:layout_constraintBottom_toBottomOf="parent"-->
+                    <!--android:layout_marginBottom="8dp"-->
+                    <!--android:id="@+id/ns_spanish" />-->
 
                     <!--<ImageView-->
-                        <!--android:layout_width="80dp"-->
-                        <!--android:layout_height="80dp"-->
-                        <!--android:src="@drawable/spanish_flag"-->
-                        <!--android:layout_marginTop="10dp"-->
-                        <!--app:layout_constraintTop_toBottomOf="@+id/view8"-->
-                        <!--app:layout_constraintRight_toLeftOf="@+id/view9"-->
-                        <!--android:layout_marginRight="16dp"-->
-                        <!--app:layout_constraintBottom_toBottomOf="parent"-->
-                        <!--android:layout_marginBottom="8dp"-->
-                        <!--android:id="@+id/ns_spanish" />-->
+                    <!--android:layout_width="80dp"-->
+                    <!--android:layout_height="80dp"-->
+                    <!--android:src="@drawable/english_flag"-->
 
-                    <!--<ImageView-->
-                        <!--android:layout_width="80dp"-->
-                        <!--android:layout_height="80dp"-->
-                        <!--android:src="@drawable/english_flag"-->
-
-                        <!--android:layout_marginRight="0dp"-->
-                        <!--app:layout_constraintLeft_toRightOf="@+id/view9"-->
-                        <!--android:layout_marginLeft="16dp"-->
-                        <!--android:layout_marginTop="8dp"-->
-                        <!--app:layout_constraintTop_toBottomOf="@+id/view8"-->
-                        <!--app:layout_constraintBottom_toBottomOf="parent"-->
-                        <!--android:layout_marginBottom="8dp"-->
-                        <!--android:id="@+id/ns_english" />-->
+                    <!--android:layout_marginRight="0dp"-->
+                    <!--app:layout_constraintLeft_toRightOf="@+id/view9"-->
+                    <!--android:layout_marginLeft="16dp"-->
+                    <!--android:layout_marginTop="8dp"-->
+                    <!--app:layout_constraintTop_toBottomOf="@+id/view8"-->
+                    <!--app:layout_constraintBottom_toBottomOf="parent"-->
+                    <!--android:layout_marginBottom="8dp"-->
+                    <!--android:id="@+id/ns_english" />-->
 
                     <!--<TextView-->
-                        <!--android:id="@+id/ns_spanish_text"-->
-                        <!--android:layout_width="wrap_content"-->
-                        <!--android:layout_height="wrap_content"-->
+                    <!--android:id="@+id/ns_spanish_text"-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
 
-                        <!--android:layout_marginLeft="8dp"-->
-                        <!--android:layout_marginRight="8dp"-->
-                        <!--android:layout_marginTop="8dp"-->
-                        <!--android:text="Spanish"-->
-                        <!--app:layout_constraintHorizontal_bias="0.642"-->
-                        <!--app:layout_constraintLeft_toLeftOf="@+id/ns_spanish"-->
-                        <!--app:layout_constraintRight_toRightOf="@+id/ns_spanish"-->
-                        <!--app:layout_constraintTop_toBottomOf="@+id/ns_spanish" />-->
+                    <!--android:layout_marginLeft="8dp"-->
+                    <!--android:layout_marginRight="8dp"-->
+                    <!--android:layout_marginTop="8dp"-->
+                    <!--android:text="Spanish"-->
+                    <!--app:layout_constraintHorizontal_bias="0.642"-->
+                    <!--app:layout_constraintLeft_toLeftOf="@+id/ns_spanish"-->
+                    <!--app:layout_constraintRight_toRightOf="@+id/ns_spanish"-->
+                    <!--app:layout_constraintTop_toBottomOf="@+id/ns_spanish" />-->
 
                     <!--<TextView-->
-                        <!--android:id="@+id/ns_english_text"-->
-                        <!--android:layout_width="wrap_content"-->
-                        <!--android:layout_height="wrap_content"-->
+                    <!--android:id="@+id/ns_english_text"-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
 
-                        <!--android:layout_marginLeft="8dp"-->
-                        <!--android:layout_marginRight="8dp"-->
-                        <!--android:layout_marginTop="8dp"-->
-                        <!--android:text="English"-->
-                        <!--app:layout_constraintLeft_toLeftOf="@+id/ns_english"-->
-                        <!--app:layout_constraintRight_toRightOf="@+id/ns_english"-->
-                        <!--app:layout_constraintTop_toBottomOf="@+id/ns_english" />-->
+                    <!--android:layout_marginLeft="8dp"-->
+                    <!--android:layout_marginRight="8dp"-->
+                    <!--android:layout_marginTop="8dp"-->
+                    <!--android:text="English"-->
+                    <!--app:layout_constraintLeft_toLeftOf="@+id/ns_english"-->
+                    <!--app:layout_constraintRight_toRightOf="@+id/ns_english"-->
+                    <!--app:layout_constraintTop_toBottomOf="@+id/ns_english" />-->
 
                     <View
+                        android:id="@+id/view9"
                         android:layout_width="1dp"
                         android:layout_height="1dp"
-                        android:layout_marginRight="8dp"
-                        app:layout_constraintRight_toRightOf="parent"
                         android:layout_marginLeft="8dp"
-                        app:layout_constraintLeft_toLeftOf="parent"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
 
-                        android:id="@+id/view9"></View>
-
-
+                        app:layout_constraintRight_toRightOf="parent"></View>
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
 
 
             </androidx.cardview.widget.CardView>
+
             <androidx.cardview.widget.CardView
-                app:cardCornerRadius="5dp"
-                app:cardElevation="1dp"
+                android:id="@+id/user_status"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginRight="8dp"
-                app:layout_constraintRight_toRightOf="parent"
                 android:layout_marginLeft="8dp"
-                app:layout_constraintLeft_toLeftOf="parent"
                 android:layout_marginTop="8dp"
-                app:layout_constraintTop_toBottomOf="@+id/cardView"
-                android:id="@+id/user_status"
-                app:layout_constraintHorizontal_bias="0.0">
+                android:layout_marginRight="8dp"
+                app:cardCornerRadius="5dp"
+                app:cardElevation="1dp"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cardView">
 
 
                 <androidx.constraintlayout.widget.ConstraintLayout
@@ -196,9 +195,9 @@
                         android:id="@+id/user_status_center"
                         android:layout_width="0dp"
                         android:layout_height="1dp"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginLeft="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginBottom="8dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent"></View>
@@ -207,8 +206,8 @@
                         android:id="@+id/ns_username"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginLeft="16dp"
                         android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
                         android:fontFamily="@font/productbold"
                         android:text="Doggo"
                         android:textColor="@color/topColor"
@@ -221,10 +220,10 @@
                         android:id="@+id/user_detail"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
-                        android:layout_marginLeft="16dp"
                         android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginBottom="8dp"
                         android:fontFamily="@font/productreg"
                         android:text="Sign in to save your progress"
                         app:layout_constraintBottom_toBottomOf="@+id/ns_sign_in"
@@ -235,17 +234,17 @@
                         android:id="@+id/ns_sign_in"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
+                        android:layout_marginTop="8dp"
 
 
                         android:layout_marginRight="8dp"
-                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="8dp"
                         android:elevation="2dp"
-                        android:paddingBottom="10dp"
-
                         android:paddingLeft="20dp"
-                        android:paddingRight="20dp"
+
                         android:paddingTop="10dp"
+                        android:paddingRight="20dp"
+                        android:paddingBottom="10dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintEnd_toEndOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
@@ -258,28 +257,24 @@
                         fancy:fb_textColor="@color/colorPrimary"></mehdi.sakout.fancybuttons.FancyButton>
 
 
-
-
-
-
-
                 </androidx.constraintlayout.widget.ConstraintLayout>
 
 
             </androidx.cardview.widget.CardView>
+
             <androidx.cardview.widget.CardView
-                app:cardCornerRadius="5dp"
-                app:cardElevation="1dp"
+                android:id="@+id/cardView2"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginRight="8dp"
-                app:layout_constraintRight_toRightOf="parent"
                 android:layout_marginLeft="8dp"
-                app:layout_constraintLeft_toLeftOf="parent"
                 android:layout_marginTop="8dp"
-                app:layout_constraintTop_toBottomOf="@+id/user_status"
-                android:id="@+id/cardView2"
-                app:layout_constraintHorizontal_bias="0.0">
+                android:layout_marginRight="8dp"
+                app:cardCornerRadius="5dp"
+                app:cardElevation="1dp"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/user_status">
 
 
                 <androidx.constraintlayout.widget.ConstraintLayout
@@ -287,17 +282,17 @@
                     android:layout_height="80dp">
 
                     <View
+                        android:id="@+id/view10"
                         android:layout_width="1dp"
                         android:layout_height="1dp"
-                        android:layout_marginRight="8dp"
-                        app:layout_constraintRight_toRightOf="parent"
                         android:layout_marginLeft="8dp"
-                        app:layout_constraintLeft_toLeftOf="parent"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        android:layout_marginBottom="8dp"
-                        app:layout_constraintTop_toTopOf="parent"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/view10"></View>
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintLeft_toLeftOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"></View>
 
 
                     <TextView
@@ -328,39 +323,36 @@
                         app:layout_constraintTop_toBottomOf="@+id/view10" />
 
 
-
-
                     <androidx.appcompat.widget.AppCompatSpinner
-                        android:entries="@array/words_per_session_array"
+                        android:id="@+id/wps_spinner"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginRight="8dp"
-                        app:layout_constraintRight_toRightOf="parent"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        android:layout_marginBottom="8dp"
-                        app:layout_constraintTop_toTopOf="parent"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/wps_spinner"></androidx.appcompat.widget.AppCompatSpinner>
-
-
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:entries="@array/words_per_session_array"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"></androidx.appcompat.widget.AppCompatSpinner>
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
 
 
             </androidx.cardview.widget.CardView>
+
             <androidx.cardview.widget.CardView
-                app:cardCornerRadius="5dp"
+                android:id="@+id/cardView3"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="8dp"
-                android:layout_marginRight="8dp"
                 android:layout_marginTop="8dp"
+                android:layout_marginRight="8dp"
+                app:cardCornerRadius="5dp"
                 app:cardElevation="1dp"
                 app:layout_constraintLeft_toLeftOf="parent"
                 app:layout_constraintRight_toRightOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cardView2"
-                android:id="@+id/cardView3">
+                app:layout_constraintTop_toBottomOf="@+id/cardView2">
 
 
                 <androidx.constraintlayout.widget.ConstraintLayout
@@ -371,10 +363,10 @@
                         android:id="@+id/view1"
                         android:layout_width="1dp"
                         android:layout_height="1dp"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginLeft="8dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
@@ -412,12 +404,12 @@
 
                     <androidx.appcompat.widget.AppCompatSpinner
                         android:id="@+id/rps_spinner"
-                        android:entries="@array/words_per_session_array"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
+                        android:entries="@array/words_per_session_array"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
@@ -428,35 +420,35 @@
 
 
             </androidx.cardview.widget.CardView>
+
             <androidx.cardview.widget.CardView
-                app:cardCornerRadius="5dp"
+                android:id="@+id/cardView4"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="8dp"
-                android:layout_marginRight="8dp"
                 android:layout_marginTop="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginBottom="8dp"
+                app:cardCornerRadius="5dp"
                 app:cardElevation="1dp"
                 app:layout_constraintLeft_toLeftOf="parent"
                 app:layout_constraintRight_toRightOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/cardView3"
-                android:id="@+id/cardView4"
-                android:layout_marginBottom="8dp">
+                app:layout_constraintTop_toBottomOf="@+id/cardView3">
 
 
                 <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp"
-                    android:layout_marginBottom="10dp"
-                    >
+                    android:layout_marginBottom="10dp">
 
                     <View
                         android:id="@+id/view4"
                         android:layout_width="1dp"
                         android:layout_height="1dp"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginLeft="8dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
@@ -492,17 +484,16 @@
                         app:layout_constraintTop_toBottomOf="@+id/view4" />
 
                     <com.kyleduo.switchbutton.SwitchButton
-                        android:checked="true"
+                        android:id="@+id/sound_switch"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
                         android:layout_marginRight="8dp"
-                        app:layout_constraintRight_toRightOf="parent"
-                        android:id="@+id/sound_switch"
-                        app:layout_constraintBottom_toBottomOf="parent"
                         android:layout_marginBottom="8dp"
-                        app:layout_constraintTop_toTopOf="parent"
-                        android:layout_marginTop="8dp" />
-
+                        android:checked="true"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintRight_toRightOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
@@ -515,8 +506,8 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginLeft="8dp"
-                android:layout_marginRight="8dp"
                 android:layout_marginTop="8dp"
+                android:layout_marginRight="8dp"
                 app:cardCornerRadius="5dp"
                 app:cardElevation="1dp"
                 app:layout_constraintLeft_toLeftOf="parent"
@@ -532,10 +523,10 @@
                         android:id="@+id/viewi"
                         android:layout_width="1dp"
                         android:layout_height="1dp"
-                        android:layout_marginBottom="8dp"
                         android:layout_marginLeft="8dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
@@ -575,9 +566,9 @@
                         android:id="@+id/image_quality_spinner"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
-                        android:layout_marginRight="8dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginRight="8dp"
+                        android:layout_marginBottom="8dp"
                         android:entries="@array/image_quality_String_array"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
@@ -594,13 +585,13 @@
                 android:id="@+id/privacy_policy_card"
                 android:layout_width="match_parent"
                 android:layout_height="48sp"
-                android:layout_marginBottom="8dp"
-
-                android:layout_marginEnd="8dp"
-                android:layout_marginLeft="8dp"
-                android:layout_marginRight="8dp"
                 android:layout_marginStart="8dp"
+
+                android:layout_marginLeft="8dp"
                 android:layout_marginTop="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginBottom="8dp"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -614,10 +605,10 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
-                        android:layout_marginLeft="16dp"
                         android:layout_marginStart="16dp"
+                        android:layout_marginLeft="16dp"
                         android:layout_marginTop="8dp"
+                        android:layout_marginBottom="8dp"
                         android:fontFamily="@font/productreg"
                         android:text="Privacy policy"
                         app:layout_constraintBottom_toBottomOf="parent"

@@ -1,5 +1,5 @@
 <component name="libraryTable">
-  <library name="Gradle: com.kyleduo.switchbutton:library:1.4.6@aar">
+  <library name="Gradle: com.kyleduo.switchbutton:library:1.4.6@aar" external-system-id="GRADLE">
     <CLASSES>
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/db12d37b79a4b601dda4f0c77ea692b2/transformed/jetified-library-1.4.6/res" />
       <root url="file://$USER_HOME$/.gradle/caches/transforms-3/db12d37b79a4b601dda4f0c77ea692b2/transformed/jetified-library-1.4.6/AndroidManifest.xml" />

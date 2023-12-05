@@ -5,7 +5,7 @@
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="title_activity_practice_finished">PracticeFinishedActivity</string>
     <string name="noInternet">No internet connection. Cannot load the image</string>
-    <string name="waitingForImage">Waiting for the image to load...</string>
+    <string name="waitingForImage">Waiting for the image to load…</string>
     <string name="buyapptitle">GO PRO! \nACHIEVE MORE!</string>
     <string name="buyappfeatures">Instant photo load\nNo ads\nFull offline</string>
     <string name="removeAds">FUND THE APP\nBY REMOVING ADS</string>

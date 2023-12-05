@@ -1,5 +1,6 @@
 <component name="libraryTable">
-  <library name="Gradle: com.anjlab.android.iab.v3:library:1.0.44">
+  <library name="Gradle: com.anjlab.android.iab.v3:library:1.0.44" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="com.anjlab.android.iab.v3" artifactId="library" version="1.0.44" />
     <CLASSES>
       <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.anjlab.android.iab.v3/library/1.0.44/add169444f38ac23ffae27326c75e33fedef73ba/library-1.0.44.jar!/" />
     </CLASSES>
