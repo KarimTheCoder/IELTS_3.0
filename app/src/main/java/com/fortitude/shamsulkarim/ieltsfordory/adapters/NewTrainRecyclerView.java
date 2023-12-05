@@ -8,6 +8,8 @@ import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 import android.speech.tts.TextToSpeech;
 import androidx.recyclerview.widget.RecyclerView;
+
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -57,12 +59,12 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         storage = FirebaseStorage.getInstance();
         storageRef = storage.getReferenceFromUrl("gs://last-release-spanish-vocabular.appspot.com");
         try{
-            connected = ConnectivityHelper.isConnectedToNetwork(ctx);
+            connected = ConnectivityHelper.isConnectedToNetwork(context);
         }catch (NullPointerException i ){
 
 
         }
-
+        Log.i("Connectivity","isConnected "+connected);
 
         this.word = word;
         this.ctx = context;
