@@ -1,7 +1,5 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui.fragments;
 
-
-
 import android.annotation.TargetApi;
 import android.app.TimePickerDialog;
 import android.content.Context;
@@ -28,6 +26,7 @@ import android.view.ViewGroup;
 import android.widget.CompoundButton;
 import android.widget.TextView;
 import android.widget.TimePicker;
+import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity;
@@ -45,9 +44,7 @@ import java.util.Locale;
 import de.cketti.mailto.EmailIntentBuilder;
 import mehdi.sakout.fancybuttons.FancyButton;
 
-/**
- * A simple {@link Fragment} subclass.
- */
+
 public class ProfileFragment extends Fragment implements View.OnClickListener {
 
     Toolbar toolbar;
@@ -112,6 +109,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         reminderSwitch.setOnCheckedChangeListener((buttonView, isChecked) -> {
 
+            Toast.makeText(requireContext(),"Reminder is unavailable now",Toast.LENGTH_SHORT).show();
 
         });
 
@@ -141,6 +139,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 //
         reportABug.setOnClickListener(this);
         downloadVocabularyBuilder.setOnClickListener(this);
+        reminderSwitch.setOnClickListener(this);
 //
 //
         initializingSQLDatabase(v.getContext());
@@ -312,6 +311,13 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
             Uri appUrl = Uri.parse("https://play.google.com/store/apps/details?id=com.fortitude.apps.vocabularybuilder");
             Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
             this.startActivity(rateApp);
+
+        }
+
+        if( v == setReminder){
+
+            Toast.makeText(requireContext(),"Reminder is unavailable now",Toast.LENGTH_SHORT).show();
+
 
         }
 
