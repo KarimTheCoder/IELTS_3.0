@@ -5,13 +5,10 @@ import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.util.DisplayMetrics;
-import android.util.Log;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
@@ -26,7 +23,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.database.IntermediatewordDatabase
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.FavoriteWords;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.HomeFragment;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.LearnedWords;
-import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.NewWordFragment;
+import com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.WordFragment;
 import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
@@ -625,7 +622,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 //            learnedButton.setIconResource(R.drawable.ic_school);
 //            favoriteButton.setIconResource(R.drawable.ic_favorite);
 //            profileButton.setIconResource(R.drawable.ic_person);
-            NewWordFragment wordFragment = new NewWordFragment();
+            WordFragment wordFragment = new WordFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,wordFragment).commit();
 
             homeBottomLine.setVisibility(View.INVISIBLE);

@@ -34,7 +34,7 @@ import java.util.List;
 /**
  * A simple {@link Fragment} subclass.
  */
-public class NewWordFragment extends Fragment {
+public class WordFragment extends Fragment {
     private RecyclerView recyclerView;
     private WordRecyclerViewAdapter adapter;
     private RecyclerView.LayoutManager layoutManager;
@@ -51,7 +51,7 @@ public class NewWordFragment extends Fragment {
     int beginnerPos;
     private FloatingSearchView sv;
 
-    public NewWordFragment() {
+    public WordFragment() {
         // Required empty public constructor
     }
 
