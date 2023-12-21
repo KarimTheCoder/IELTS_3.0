@@ -3,7 +3,6 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/activity_start_training"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/grey"
@@ -45,7 +44,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@drawable/dropshadow"
-                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"></View>
+                app:layout_constraintTop_toBottomOf="@id/start_training_toolbar" />
 
             <androidx.cardview.widget.CardView
                 android:id="@+id/status_card"
@@ -167,7 +166,6 @@
 
 
                         <ImageView
-                            android:id="@+id/pro_image"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
 
@@ -193,7 +191,6 @@
                             app:layout_constraintTop_toTopOf="parent" />
 
                         <TextView
-                            android:id="@+id/go_pro_sub"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="8dp"
@@ -243,7 +240,6 @@
 
 
                         <TextView
-                            android:id="@+id/fund_text"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginStart="8dp"
@@ -272,9 +268,6 @@
     </ScrollView>
 
 
-
-
-
     <View
         android:id="@+id/view12"
         android:layout_width="0dp"
@@ -285,7 +278,7 @@
         android:background="#fff"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintRight_toRightOf="parent"></View>
+        app:layout_constraintRight_toRightOf="parent" />
 
     <mehdi.sakout.fancybuttons.FancyButton
         android:id="@+id/no_word_home"

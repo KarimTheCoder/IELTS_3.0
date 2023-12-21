@@ -4,8 +4,6 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.speech.tts.TextToSpeech;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -60,7 +58,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         storageRef = storage.getReferenceFromUrl("gs://last-release-spanish-vocabular.appspot.com");
         try{
             connected = ConnectivityHelper.isConnectedToNetwork(context);
-        }catch (NullPointerException i ){
+        }catch (NullPointerException ignored){
 
 
         }
@@ -94,16 +92,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             else {
                 view = LayoutInflater.from(parent.getContext()).inflate(R.layout.train_english_only,parent,false);
             }
-            DefinationAdapter viewHolder = new DefinationAdapter(view);
 
-            return viewHolder;
+            return new DefinationAdapter(view);
         }
 
         if( viewType == AD_LAYOUT){
 
             view = LayoutInflater.from(parent.getContext()).inflate(R.layout.ad_layout,parent,false);
-            BannerAdLayout bannerAdLayout = new BannerAdLayout(view);
-            return bannerAdLayout;
+            return new BannerAdLayout(view);
 
         }
 
@@ -111,16 +107,14 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         if(viewType == SERVER_IMAGE_VIEW){
 
             view = LayoutInflater.from(parent.getContext()).inflate(R.layout.image_from_server,parent,false);
-            ImageViewHolder imageViewHolder = new ImageViewHolder(view);
-            return imageViewHolder;
+            return new ImageViewHolder(view);
 
 
         }
 
         else {
             view = LayoutInflater.from(parent.getContext()).inflate(R.layout.train_examples,parent,false);
-            ExampleAdapter exampleAdapter = new ExampleAdapter(view);
-            return exampleAdapter;
+            return new ExampleAdapter(view);
         }
 
 
@@ -171,8 +165,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
 
                 if(connected){
-//                    DownloadImage downloadImage = new DownloadImage(imageViewHolder.image,imageViewHolder.imageDownloadProgress,"aquatic");
-//                    downloadImage.execute("aquatic");
                     String wordName = word.getWord().toLowerCase();
 
                     imageViewHolder.imageState.setImageResource(R.drawable.waiting_for_image);
@@ -194,9 +186,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
                             imageViewHolder.imageStateText.setText(" ");
 
 
-
-//                imageView.setImageBitmap(Bitmap.createScaledBitmap(bmp, imageView.getWidth(),
-//                        imageView.getHeight(), false));
                         }});
 
 
@@ -294,13 +283,13 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             if(v == speak){
 
                 tts.setLanguage(Locale.US);
-                tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null);
+                tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null,null);
             }
 
         }
     }
 
-    public class ExampleAdapter extends RecyclerView.ViewHolder{
+    public static class ExampleAdapter extends RecyclerView.ViewHolder{
 
         TextView example;
         //Typeface comfortaRegular;

@@ -59,19 +59,14 @@ public class AdvancedWordDatabase extends SQLiteOpenHelper{
 
         long data = db.insert(TABLE_NAME,null,cv);
 
-        if(data == -1){
-            return false;
-        }else {
-            return true;
-        }
+        return data != -1;
 
 
     }
 
     public Cursor getData(){
         SQLiteDatabase db = this.getWritableDatabase();
-        Cursor res = db.rawQuery("select * from "+TABLE_NAME,null);
-        return res;
+        return db.rawQuery("select * from "+TABLE_NAME,null);
 
 
     }

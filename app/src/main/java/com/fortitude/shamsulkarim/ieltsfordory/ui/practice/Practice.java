@@ -105,9 +105,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
             setContentView(R.layout.activity_new_train);
 
-//            this.startActivity(new Intent(this, PracticeFinished.class));
-//            this.finish();
-
 
         initializingSQLDatabase();
         initialization();
@@ -142,10 +139,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
             mistakeCollector[i] = 0;
 
         }
-//
-//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
-//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
         getOnBackPressedDispatcher().addCallback(new OnBackPressedCallback(true) {
@@ -764,9 +757,7 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
         answerCard2.setVisibility(View.INVISIBLE);
         answerCard3.setVisibility(View.INVISIBLE);
         answerCard4.setVisibility(View.INVISIBLE);
-//        wordViewMiddle.setVisibility(View.INVISIBLE);
 
-      //  wordView.setTypeface(comfortaRegular);
     }
     private void addingNewWords() {
 
@@ -857,8 +848,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
         fab.animate().scaleX(1f).scaleY(1f).setDuration(350L).setInterpolator(new AnticipateOvershootInterpolator());
 
         recyclerView.setVisibility(View.VISIBLE);
-      //  wordViewMiddle.setText("");
-      //  wordViewMiddle.setVisibility(View.INVISIBLE);
         answerCard1.setVisibility(View.INVISIBLE);
         answerCard2.setVisibility(View.INVISIBLE);
         answerCard3.setVisibility(View.INVISIBLE);
@@ -1211,24 +1200,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
     private Boolean showInterstitialAd(Boolean isAdShown){
 
-//        if(mPublisherInterstitialAd.isLoaded()){
-//
-//
-//
-//            if( isAdShown == false){
-//
-//                if( cb != 1){
-//
-//                    mPublisherInterstitialAd.show();
-//                }
-//
-//
-//
-//                isAdShown = true;
-//            }
-//
-//
-//        }
         return isAdShown;
     }
 }

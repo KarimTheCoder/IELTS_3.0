@@ -35,8 +35,7 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
     public DisplayLearnedWordsViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.display_learned_words_row,parent,false);
 
-        DisplayLearnedWordsViewHolder viewHolder = new DisplayLearnedWordsViewHolder(view);
-        return viewHolder;
+        return new DisplayLearnedWordsViewHolder(view);
     }
 
     @Override
@@ -47,13 +46,6 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
         holder.background.setBackgroundColor(Color.parseColor(color));
 
         holder.word.setText(word.getWord());
-//        if(SplashScreen.languageId>= 1){
-//
-//            holder.translation.setText(word.getExtra());
-//        }else{
-//
-//            holder.translation.setText(word.getTranslation());
-//        }
 
     }
 
@@ -62,7 +54,7 @@ public class DisplayLearnedWordsAdapter extends RecyclerView.Adapter<DisplayLear
         return words.size();
     }
 
-    class DisplayLearnedWordsViewHolder extends RecyclerView.ViewHolder{
+    static class DisplayLearnedWordsViewHolder extends RecyclerView.ViewHolder{
 
         TextView word, translation;
         ImageView background;

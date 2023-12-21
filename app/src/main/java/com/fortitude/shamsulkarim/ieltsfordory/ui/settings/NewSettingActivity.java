@@ -1,13 +1,16 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui.settings;
 
-import android.app.ProgressDialog;
+import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.net.Uri;
 import android.os.Handler;
+
+import androidx.activity.result.ActivityResult;
+import androidx.activity.result.ActivityResultCallback;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
@@ -18,10 +21,10 @@ import androidx.appcompat.widget.Toolbar;
 import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
+import android.widget.ProgressBar;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
-
 import com.fortitude.shamsulkarim.ieltsfordory.adapters.LanguageAdapter;
 import com.fortitude.shamsulkarim.ieltsfordory.database.AdvancedWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.database.BeginnerWordDatabase;
@@ -48,10 +51,8 @@ import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.kyleduo.switchbutton.SwitchButton;
 import com.yarolegovich.lovelydialog.LovelyStandardDialog;
-
 import java.util.ArrayList;
 import java.util.List;
-
 import mehdi.sakout.fancybuttons.FancyButton;
 
 public class NewSettingActivity extends AppCompatActivity implements View.OnClickListener {
@@ -73,7 +74,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private SharedPreferences sp;
     private SwitchButton soundSwitch;
     private boolean switchState = true;
-    private ProgressDialog progressDialog;
+    private ProgressBar progressBar;
     private CardView privacyPolicyCard;
 
     // google sign in
@@ -91,6 +92,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private int isPrevUser = 0;
     private boolean connected;
 
+    private ActivityResultLauncher<Intent> activityResultLauncher;
 
 
     @Override
@@ -108,7 +110,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         privacyPolicyCard.setOnClickListener(this);
 
 
-
+        progressBar =  findViewById(R.id.progressbar);
+        progressBar.setVisibility(View.INVISIBLE);
 
         initialization();
         setSpinner();
@@ -284,6 +287,48 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             });
         }
 
+
+        activityResultLauncher =
+                registerForActivityResult(
+                        new ActivityResultContracts.StartActivityForResult(),
+                        new ActivityResultCallback<ActivityResult>() {
+                            @Override
+                            public void onActivityResult(ActivityResult result) {
+
+                                if (result.getResultCode() == Activity.RESULT_OK) {
+                                    Intent data = result.getData();
+                                    int requestCode = result.getResultCode();
+
+                                    // Do something with the data
+
+//                                    signInAndSync.authenticateUser( data);
+
+                                    Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+                                    try {
+                                        // Google Sign In was successful, authenticate with Firebase
+                                        GoogleSignInAccount account = task.getResult(ApiException.class);
+                                        firebaseAuthWithGoogle(account);
+                                        //progressDialog.show();
+                                        progressCompleted(false);
+                                        // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
+                                    } catch (ApiException e) {
+                                        // Google Sign In failed, update UI appropriately
+                                        Log.w(TAG, "Google sign in failed", e);
+                                        //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
+                                        // [START_EXCLUDE]
+                                        updateUI(null);
+                                        // [END_EXCLUDE]
+                                    }
+                                }
+
+
+
+
+
+                            }
+                        }
+                );
+
     }
 
 
@@ -298,21 +343,9 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         toolbar.setTitle("Settings");
         ///---------------
 
-        progressDialog = new ProgressDialog(this);
-        progressDialog.setMessage("Loading...");
-
         // Checking Network Connection
 
         try{
-//            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-//            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//                //we are connected to a network
-//                connected = true;
-//            }
-//            else{
-//                connected = false;
-//            }
 
             connected = ConnectivityHelper.isConnectedToNetwork(this);
         }catch (NullPointerException n){
@@ -397,7 +430,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         if(connected){
 
             Intent signInIntent = mGoogleSignInClient.getSignInIntent();
-            startActivityForResult(signInIntent, RC_SIGN_IN);
+            Toast.makeText(this,"Signing in initiated",Toast.LENGTH_SHORT).show();
+            activityResultLauncher.launch(signInIntent);
         }else {
 
             Toast.makeText(this,"Please connect to the internet",Toast.LENGTH_SHORT).show();
@@ -435,20 +469,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             userDetail.setText("Sign in to save your progress");
             signIn.setText("Sing in");
         }
-        //  hideProgressDialog();
-//        if (user != null) {
-//            mStatusTextView.setText(getString(R.string.google_status_fmt, user.getEmail()));
-//            mDetailTextView.setText(getString(R.string.firebase_status_fmt, user.getUid()));
-//
-//            findViewById(R.id.sign_in_button).setVisibility(View.GONE);
-//            findViewById(R.id.sign_out_and_disconnect).setVisibility(View.VISIBLE);
-//        } else {
-//            mStatusTextView.setText(R.string.signed_out);
-//            mDetailTextView.setText(null);
-//
-//            findViewById(R.id.sign_in_button).setVisibility(View.VISIBLE);
-//            findViewById(R.id.sign_out_and_disconnect).setVisibility(View.GONE);
-//        }
     }
 
 
@@ -521,23 +541,10 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         int i = sp.getInt("language",0);
 
         if( i == 0){
-//
-//            spanishFlag.setImageResource(R.drawable.spanish_flag);
-//            englishFlag.setImageResource(R.drawable.english_flag_selected);
-//
-//            spanishText.setTypeface(null, Typeface.NORMAL);
-//            englishText.setTypeface(null, Typeface.BOLD);
 
         }
 
         if( i == 1){
-
-//            spanishFlag.setImageResource(R.drawable.spanish_flag_selected);
-//            englishFlag.setImageResource(R.drawable.english_flag);
-//
-//
-//            spanishText.setTypeface(null, Typeface.BOLD);
-//            englishText.setTypeface(null, Typeface.NORMAL);
 
         }
 
@@ -560,25 +567,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     public void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         //Toast.makeText(getApplicationContext(), "On activity result",Toast.LENGTH_SHORT).show();
-
-        // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
-        if (requestCode == RC_SIGN_IN) {
-            Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
-            try {
-                // Google Sign In was successful, authenticate with Firebase
-                GoogleSignInAccount account = task.getResult(ApiException.class);
-                firebaseAuthWithGoogle(account);
-                progressDialog.show();
-               // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
-            } catch (ApiException e) {
-                // Google Sign In failed, update UI appropriately
-                Log.w(TAG, "Google sign in failed", e);
-              //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
-                // [START_EXCLUDE]
-                updateUI(null);
-                // [END_EXCLUDE]
-            }
-        }
     }
 
     private void askToSync(){
@@ -595,7 +583,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             syncSQL();
                         }
                     })
-                    .setNegativeButton(android.R.string.no, null)
+                    .setNegativeButton(android.R.string.no, v -> progressCompleted(true))
                     .show();
         }
 
@@ -621,7 +609,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                     if(dataSnapshot.exists() &&  i == 6){
 
-                        progressDialog.cancel();
+                        //progressDialog.cancel();
+                        progressCompleted(true);
                         askOnce = true;
                         askToSync();
 
@@ -738,7 +727,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -1024,7 +1013,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             updateUI(user);
                             Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
                             getFirebase();
-                            progressDialog.cancel();
+                            //progressDialog.cancel();
+                            progressCompleted(true);
                             // askToSync();
 
                         } else {
@@ -1033,7 +1023,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             Toast.makeText(NewSettingActivity.this, "Failed to sign in",
                                     Toast.LENGTH_SHORT).show();
                             updateUI(null);
-                            progressDialog.cancel();
+                            //progressDialog.cancel();
+                            progressCompleted(true);
 
                         }
 
@@ -1043,6 +1034,19 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                         // [END_EXCLUDE]
                     }
                 });
+    }
+
+    public void progressCompleted(boolean isCompleted) {
+
+        if(isCompleted){
+
+
+            progressBar.setVisibility(View.INVISIBLE);
+        }else {
+
+            progressBar.setVisibility(View.VISIBLE);
+        }
+
     }
 
 

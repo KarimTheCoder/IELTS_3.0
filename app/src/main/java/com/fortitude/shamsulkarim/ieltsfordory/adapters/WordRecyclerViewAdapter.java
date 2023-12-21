@@ -39,7 +39,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     final static int WORD_VIEW_TYPE = 0;
     final static int AD_VIEW_TYPE = 1;
     SharedPreferences sp;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
     int languageId;
     int favoriteCount;
     boolean connected = false;
@@ -54,15 +54,6 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         favoriteLevel = sp.getInt("prevWordSelection",0);
-//        ConnectivityManager connectivityManager = (ConnectivityManager)context.getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
 
         if(!sp.contains("favoriteCountProfile")){
 
@@ -99,8 +90,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
                     view = LayoutInflater.from(parent.getContext()).inflate(R.layout.second_language,parent,false);
                 }
-                WordViewHolder viewHolder = new WordViewHolder(view);
-                return viewHolder;
+                return new WordViewHolder(view);
 
             case AD_VIEW_TYPE:
 
@@ -180,22 +170,6 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
             case AD_VIEW_TYPE:
 
                 default:
-//
-//                    NativeExpressAdViewHolder nativeExpressHolder =
-//                            (NativeExpressAdViewHolder) holder;
-//                    NativeExpressAdView adView =
-//                            (NativeExpressAdView) words.get(position);
-//                    ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
-//
-//                    if (adCardView.getChildCount() > 0) {
-//                        adCardView.removeAllViews();
-//                    }
-//                    if (adView.getParent() != null) {
-//                        ((ViewGroup) adView.getParent()).removeView(adView);
-//                    }
-//
-//                    // Add the Native Express ad to the native express ad view.
-//                    adCardView.addView(adView);
 
         }
 
@@ -313,11 +287,6 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
             cardView.setPreventCornerOverlap(false);
             tts = new TextToSpeech(itemView.getContext(), this);
 
-//            wordView.setTypeface(ABeeZee);
-//            translationView.setTypeface(ABeeZee);
-//            grammarView.setTypeface(ABeeZee);
-//            exampleView1.setTypeface(ABeeZee);
-
             if(languageId == 1){
                 secondLanguage.setTypeface(ABeeZeeItalic);
                 englishLanguage.setTypeface(ABeeZeeItalic);
@@ -417,7 +386,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     // Native Express ad ----------------------------------------------------------------------------
 
 
-    public class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
+    public static class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
 
 
         public NativeExpressAdViewHolder(View itemView) {

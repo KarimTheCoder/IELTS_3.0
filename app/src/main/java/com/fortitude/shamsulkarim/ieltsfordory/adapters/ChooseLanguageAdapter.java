@@ -36,9 +36,7 @@ public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAd
     public LanguageViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
         View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.language_row,parent,false);
 
-        LanguageViewHolder viewHolder = new LanguageViewHolder(view);
-
-        return viewHolder;
+        return new LanguageViewHolder(view);
     }
 
 

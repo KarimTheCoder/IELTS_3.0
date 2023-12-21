@@ -39,7 +39,6 @@ import com.gordonwong.materialsheetfab.MaterialSheetFab;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
@@ -84,18 +83,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
     public View onCreateView(LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View v = inflater.inflate(R.layout.fragment_learned_words,container,false);
         practiceWords = new ArrayList<>();
-
-//        ConnectivityManager connectivityManager = (ConnectivityManager)v.getContext().getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
-
-
 
 
         setUpFab(v);
@@ -389,11 +376,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
     private void advanceWordInitialization(){
         level = "advance";
         words.clear();
-//        startLearning.setBackgroundColor(getResources().getColor(R.color.advanceS));
-//        startLearning.setBorderColor(getResources().getColor(R.color.advanceP));
-//        startLearning.setFocusBackgroundColor(getResources().getColor(R.color.advanceP));
-
-
 
 
         words = getAdvanceWords();
@@ -435,9 +417,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
 
     private void intermediateWordInitialization(){
         level = "intermediate";
-//        startLearning.setBackgroundColor(getResources().getColor(R.color.intermediateS));
-//        startLearning.setBorderColor(getResources().getColor(R.color.intermedateP));
-//        startLearning.setFocusBackgroundColor(getResources().getColor(R.color.intermedateP));
 
 
         words.clear();
@@ -496,18 +475,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         String[] advanceExampleArray3 = getResources().getStringArray(R.array.advanced_example3);
 
 
-
-
-//        if(languageId == 0){
-//
-//            for(int i = 0; i < getResources().getStringArray(R.array.advanced_words).length; i++){
-//
-//
-//                extraArray[i] = "";
-//            }
-//
-//        }
-//
         if(languageId == 1){
 
             extraArray = getResources().getStringArray(R.array.advance_spanish);
@@ -603,16 +570,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
 
         String[] extraArray = new String[getResources().getStringArray(R.array.beginner_words).length];
 
-//        if(languageId == 0){
-//
-//            for(int i = 0; i < getResources().getStringArray(R.array.beginner_words).length; i++){
-//
-//
-//                extraArray[i] = "";
-//            }
-//
-//        }
-//
         if(languageId == 1){
 
             extraArray = getResources().getStringArray(R.array.beginner_spanish);
@@ -772,14 +729,6 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
                 final float scale = LearnedWords.this.getResources().getDisplayMetrics().density;
                 // Set the ad size and ad unit ID for each Native Express ad in the items list.
                 for (int i = 0; i <= words.size(); i += 12) {
-//                    final NativeExpressAdView adView =
-//                            (NativeExpressAdView) words.get(i);
-//                    final RelativeLayout cardView = (RelativeLayout) getView().findViewById(R.id.ad_view_container);
-//                    final int adWidth = cardView.getWidth() - cardView.getPaddingLeft()
-//                            - cardView.getPaddingRight();
-//                    AdSize adSize = new AdSize((int) (adWidth / scale), 80);
-//                    adView.setAdSize(adSize);
-//                    adView.setAdUnitId("ca-app-pub-7815894766256601/9351876774");
                 }
 
                 // Load the first Native Express ad in the items list.
@@ -793,48 +742,12 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         if (index >= words.size()) {
             return;
         }
-//
-//        Object item = words.get(index);
-//        if (!(item instanceof NativeExpressAdView)) {
-//            throw new ClassCastException("Expected item at index " + index + " to be a Native"
-//                    + " Express ad.");
-//        }
-//
-//        final NativeExpressAdView adView = (NativeExpressAdView) item;
-//
-//        // Set an AdListener on the NativeExpressAdView to wait for the previous Native Express ad
-//        // to finish loading before loading the next ad in the items list.
-//        adView.setAdListener(new AdListener() {
-//            @Override
-//            public void onAdLoaded() {
-//                super.onAdLoaded();
-//                // The previous Native Express ad loaded successfully, call this method again to
-//                // load the next ad in the items list.
-//                loadNativeExpressAd(index + 12);
-//            }
-//
-//            @Override
-//            public void onAdFailedToLoad(int errorCode) {
-//                // The previous Native Express ad failed to load. Call this method again to load
-//                // the next ad in the items list.
-//                Log.e("MainActivity", "The previous Native Express ad failed to load. Attempting to"
-//                        + " load the next Native Express ad in the items list.");
-//                loadNativeExpressAd(index + 12);
-//            }
-//        });
-//
-//        // Load the Native Express ad.
-//        adView.loadAd(new AdRequest.Builder().build());
     }
 
     private void addNativeExpressAds() {
 
         // Loop through the items array and place a new Native Express ad in every ith position in
         // the items List.
-//        for (int i = 0; i <= words.size(); i += 12) {
-//            final NativeExpressAdView adView = new NativeExpressAdView(getContext());
-//            words.add(i, adView);
-//        }
     }
 
 

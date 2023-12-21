@@ -1,7 +1,6 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui.fragments;
 
 import android.annotation.TargetApi;
-import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -16,16 +15,14 @@ import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
 import androidx.appcompat.widget.Toolbar;
-import android.util.Log;
+
 import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CompoundButton;
 import android.widget.TextView;
-import android.widget.TimePicker;
 import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
@@ -98,10 +95,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         if(!sp.contains("defaultAlarm")){
 
-//            reminderSwitch.setChecked(true);
-//            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
-//            tvTime.setText(getFormatedTime(hour, min));
-//            setReminder.setAlpha(1f);
         }
 
 
@@ -122,7 +115,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         try{
             activity.setSupportActionBar(toolbar);
-        }catch (NullPointerException i){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -158,7 +151,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         try{
             getActivity().getMenuInflater().inflate(R.menu.profile_toolbar_menus,menu);
 
-        }catch (NullPointerException i ){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -211,21 +204,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         wordProgress.setMax(wordSize);
         wordProgress.setProgress(learnedSize);
         wordProgress.setProgressColor(ContextCompat.getColor(requireContext(),R.color.colorPrimary));
-
-//        learnedNum.setText(""+learnedSize);
-//        learnedProgress.setMax(wordSize);
-//        learnedProgress.setBackgroundColor(getResources().getColor(R.color.grey));
-//        learnedProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
-//
-//        leftNum.setText(""+leftSize);
-//        leftProgress.setMax(wordSize);
-//
-//        leftProgress.setBackgroundColor(getResources().getColor(R.color.grey));
-//        leftProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
-//        learnedProgress.setProgress(learnedSize);
-//        leftProgress.setProgress(leftSize);
-//        wordProgress.setProgress(wordSize);
-//        final Handler handler = new Handler();
 
     }
 
@@ -300,7 +278,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
                         .subject("Fortitude IELTS Vocabulary")
                         .body("")
                         .start();
-            }catch (NullPointerException i){
+            }catch (NullPointerException ignored){
 
             }
         }

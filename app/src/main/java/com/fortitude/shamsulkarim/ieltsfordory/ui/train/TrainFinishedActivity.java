@@ -7,8 +7,6 @@ import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
 import android.media.MediaPlayer;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.net.Uri;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
@@ -43,8 +41,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
     //TextView  wordNum, correctNum, wrongNum, wordText, definition, spanish, example, words,correct,wrong, welldone, noWrongAnswer, mostMistakenWord;
     int sharedLearned,fiveWordSize;
-    //Toolbar toolbar;
-    //ImageView trophy;
     FancyButton trainAgain, rate;
     FloatingActionButton home;
     //CardView rateCard;
@@ -207,12 +203,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
     private void gettingLearnedCount(){
 
-//        if(sharedLearned >= fiveWordSize){
-//            sharedLearned +=fiveWordSize;
-//        }
-//        if(sharedLearned <= 0) {
-//            sharedLearned = fiveWordSize;
-//        }
         sharedLearned +=fiveWordSize;
 
 
@@ -270,7 +260,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
             // Checking Network Connection
             connected = ConnectivityHelper.isConnectedToNetwork(this);
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
 
 
@@ -296,9 +286,6 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
         home.setColorPressed(ContextCompat.getColor(this,R.color.colorPrimary));
         home.setColorNormal(ContextCompat.getColor(this,R.color.grey100));
-//        trainAgain.setFocusBackgroundColor(getResources().getColor(R.color.colorPrimaryDark));
-//        trainAgain.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
-//        trainAgain.setTextColor(getResources().getColor(R.color.grey100));
 
     }
 
@@ -363,7 +350,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -434,7 +421,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
                 updateFirebase();
             }
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
         }
 

@@ -43,7 +43,7 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
     SharedPreferences sp;
     int languageId;
     int favoriteCount;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
 
 
     public FavoriteRecyclerViewAdapter(Context context, List<Word> words) {
@@ -103,9 +103,7 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
         }
 
 
-
-        WordViewHolder viewHolder = new WordViewHolder(view);
-        return viewHolder;
+        return new WordViewHolder(view);
     }
 
 
@@ -113,11 +111,9 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
     public void onBindViewHolder(WordViewHolder holder, int position) {
 
-        int pos = position;
+        Word word = words.get(position);
 
-        Word word = words.get(pos);
-
-        if(isFav.get(pos) == true){
+        if(isFav.get(position) == true){
 
 
             holder.favorite.setIconResource(R.drawable.favorite_icon_active);
@@ -213,29 +209,6 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
             speaker = (FancyButton) itemView.findViewById(R.id.favorite_speaker);
             cardView = (CardView)itemView.findViewById(R.id.recycler_view_card);
             cardView.setPreventCornerOverlap(false);
-
-//
-//            wordView.setTypeface(ABeeZee);
-//            translationView.setTypeface(ABeeZee);
-//            grammarView.setTypeface(ABeeZee);
-//
-//            exampleView1.setTypeface(ABeeZee);
-//
-//
-//            exampleView2.setTypeface(ABeeZee);
-//            exampleView3.setTypeface(ABeeZee);
-//
-//            if(languageId == 1){
-//                secondLanguageName.setTypeface(ABeeZeeItalic);
-//                secondTranslation.setTypeface(ABeeZee);
-////                secondLanguageName.setText("Spanish");
-//            }
-//            if(languageId == 2){
-//                secondLanguageName.setText("Bangla");
-//            }
-//            if(languageId == 3){
-//                secondLanguageName.setText("Hindi");
-//            }
 
             favorite = (FancyButton) itemView.findViewById(R.id.favorite_favorite);
             favorite.setOnClickListener(this);

@@ -41,23 +41,13 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
     SharedPreferences sp;
     boolean connected;
     int favoriteCount, languageId;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
 
 
     public AdvanceAdapter(Context context, List<Object> words) {
         this.context = context;
 
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
-
-//        ConnectivityManager connectivityManager = (ConnectivityManager)context.getSystemService(Context.CONNECTIVITY_SERVICE);
-//        if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//            //we are connected to a network
-//            connected = true;
-//        }
-//        else{
-//            connected = false;
-//        }
 
         if(!sp.contains("favoriteCountProfile")){
 
@@ -115,8 +105,7 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
                     view = LayoutInflater.from(parent.getContext()).inflate(R.layout.second_language,parent,false);
                 }
 
-                WordViewHolder viewHolder = new WordViewHolder(view);
-                return viewHolder;
+                return new WordViewHolder(view);
 
             case AD_VIEW_TYPE:
             default:
@@ -211,22 +200,6 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
             case AD_VIEW_TYPE:
 
             default:
-
-//                NativeExpressAdViewHolder nativeExpressHolder =
-//                        (NativeExpressAdViewHolder) holder;
-//                NativeExpressAdView adView =
-//                        (NativeExpressAdView) words.get(position);
-//                ViewGroup adCardView = (ViewGroup) nativeExpressHolder.itemView;
-//
-//                if (adCardView.getChildCount() > 0) {
-//                    adCardView.removeAllViews();
-//                }
-//                if (adView.getParent() != null) {
-//                    ((ViewGroup) adView.getParent()).removeView(adView);
-//                }
-//
-//                // Add the Native Express ad to the native express ad view.
-//                adCardView.addView(adView);
 
 
         }
@@ -351,7 +324,7 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         }
     }
 
-    public class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
+    public static class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
 
 
         public NativeExpressAdViewHolder(View itemView) {

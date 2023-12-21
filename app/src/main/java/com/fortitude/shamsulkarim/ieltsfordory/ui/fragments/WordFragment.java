@@ -253,21 +253,6 @@ public class WordFragment extends Fragment {
 
 
         });
-//        sv.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
-//            @Override
-//            public boolean onQueryTextSubmit(String query) {
-//                return false;
-//            }
-//
-//            @Override
-//            public boolean onQueryTextChange(String query) {
-//                //FILTER AS YOU TYPE
-//                adapter.getFilter().filter(query);
-//                return false;
-//            }
-//        });
-
-
 
 
         return v;

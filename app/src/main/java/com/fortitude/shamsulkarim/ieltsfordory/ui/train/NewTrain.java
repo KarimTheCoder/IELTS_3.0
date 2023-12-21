@@ -99,11 +99,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
         setContentView(R.layout.activity_new_train);
 
-//        NewTrain.this.startActivity(new Intent(getApplicationContext(), TrainFinishedActivity.class));
-//        NewTrain.this.finish();
-
-
-
 
         sp = this.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         level = sp.getString("level","NOTHING");
@@ -124,13 +119,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
 
         }
-
-//        //ADS
-//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/3858751285");
-//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
-
-
 
 
         tts = new TextToSpeech(this, this);
@@ -223,40 +211,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         }
 
 
-//
-//
-//        if(!alreadyclicked && !next){
-//
-//            next = true;
-//
-//
-//            T.scheduleAtFixedRate(new TimerTask() {
-//                @Override
-//                public void run() {
-//                    runOnUiThread(new Runnable()
-//                    {
-//                        @Override
-//                        public void run()
-//                        {
-//
-//                            nextCount++;
-////                            fab.setProgress(nextCount,true);
-//
-//                            if( nextCount == 5){
-//                                nextCount = 0;
-//                                alreadyclicked = true;
-//                                cancel();
-//                            }
-//                        }
-//                    });
-//                }
-//            }, 1000, 1000);
-//
-//
-//        }
-//
-//
-//
         if( alreadyclicked){
             toNextWord(v);
             alreadyclicked = false;
@@ -633,16 +587,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
             }
 
         }
-//
-//        for (int j = 0; j < words.size(); j++) {
-//            if (learnedWords.size() > 0) {
-//                if (words.contains(learnedWords.get(j))) {
-//
-//                    words.remove(words.indexOf(learnedWords.get(j)));
-//                }
-//
-//            }
-//        }
         wordsPerSession += countWords;
 
         if( wordsPerSession > words.size()){
@@ -696,8 +640,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
                 IsWrongAnswer = true;
 
             }else {
-//                wordViewMiddle.setVisibility(View.VISIBLE);
-//                wordViewMiddle.setText(fiveWords.get(this.quizCycle).getWord());
             }
 
 
@@ -1123,9 +1065,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
        fab.animate().scaleX(1f).scaleY(1f).setDuration(350L).setInterpolator(new AnticipateOvershootInterpolator());
 
         recyclerView.setVisibility(View.VISIBLE);
-//
-//        wordViewMiddle.setText("");
-//        wordViewMiddle.setVisibility(View.INVISIBLE);
         answerCard1.setVisibility(View.INVISIBLE);
         answerCard2.setVisibility(View.INVISIBLE);
         answerCard3.setVisibility(View.INVISIBLE);
@@ -1141,29 +1080,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
         adapter = new NewTrainRecyclerView(this,fiveWords.get(quizCycle));
         recyclerView.setAdapter(adapter);
 
-//        DisplayMetrics dm = new DisplayMetrics();
-//        getWindowManager().getDefaultDisplay().getMetrics(dm);
-//        float width = dm.widthPixels;
-//        float height = dm.heightPixels;
-//
-//        final ValueAnimator va = ValueAnimator.ofFloat(height,0);
-//
-//        va.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(){
-//
-//            @Override
-//            public void onAnimationUpdate(ValueAnimator valueAnimator) {
-//
-//                float value = (float)valueAnimator.getAnimatedValue();
-//                recyclerView.setTranslationY(value/10);
-//            }
-//        });
-//
-//
-//        va.setRepeatMode(ValueAnimator.REVERSE);
-//        va.setInterpolator(new DecelerateInterpolator());
-//        va.setDuration(400L);
-//        va.start();
-
 
     }
 
@@ -1174,24 +1090,6 @@ public class NewTrain extends AppCompatActivity implements View.OnClickListener,
 
     private Boolean showInterstitialAd(Boolean isAdShown){
 
-//        if(mPublisherInterstitialAd.isLoaded()){
-//
-//
-//
-//            if( isAdShown == false){
-//
-//                if( cb != 1){
-//
-//                    mPublisherInterstitialAd.show();
-//                }
-//
-//
-//
-//                isAdShown = true;
-//            }
-//
-//
-//        }
         return isAdShown;
     }
 

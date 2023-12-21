@@ -6,6 +6,7 @@ import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import android.util.DisplayMetrics;
@@ -102,16 +103,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
 
         try {
-
-//            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-//            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-//                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-//                //we are connected to a network
-//                connected = true;
-//            }
-//            else{
-//                connected = false;
-//            }
 
             connected = ConnectivityHelper.isConnectedToNetwork(this);
 
@@ -287,6 +278,29 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
 
 
+
+
+        getOnBackPressedDispatcher().addCallback(new OnBackPressedCallback(true) {
+
+
+            @Override
+            public void handleOnBackPressed() {
+
+
+                if (lastBackPressTime < System.currentTimeMillis() - 4000) {
+                    toast = Toast.makeText(getApplicationContext(), "Press back again to close this app", Toast.LENGTH_LONG);
+                    toast.show();
+                    lastBackPressTime = System.currentTimeMillis();
+                } else {
+                    if (toast != null) {
+                        toast.cancel();
+                    }
+                    finish();
+                }
+
+
+            }
+        });
     }
 
 
@@ -526,7 +540,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -574,33 +588,13 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
     }
 
 
-    @Override
-    public void onBackPressed() {
-        if (this.lastBackPressTime < System.currentTimeMillis() - 4000) {
-            toast = Toast.makeText(this, "Press back again to close this app", Toast.LENGTH_LONG);
-            toast.show();
-            this.lastBackPressTime = System.currentTimeMillis();
-        } else {
-            if (toast != null) {
-                toast.cancel();
-            }
-            super.onBackPressed();
-        }
 
-
-
-    }
 
     @Override
     public void onClick(View v) {
 
         if( v == homeButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_words);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             HomeFragment homeFragment = new HomeFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,homeFragment).commit();
 
@@ -617,11 +611,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         if(v == wordButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books_active);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             WordFragment wordFragment = new WordFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,wordFragment).commit();
 
@@ -636,11 +625,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
         if(v == learnedButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school_active);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person);
             LearnedWords learnedWords = new LearnedWords();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,learnedWords).commit();
 
@@ -654,11 +638,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         }
         if(v == favoriteButton){
 
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite_active);
-//            profileButton.setIconResource(R.drawable.ic_person);
             FavoriteWords favoriteWords = new FavoriteWords();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,favoriteWords).commit();
 
@@ -670,11 +649,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 
         }
         if(v == profileButton){
-//            homeButton.setIconResource(R.drawable.ic_home);
-//            wordButton.setIconResource(R.drawable.ic_library_books);
-//            learnedButton.setIconResource(R.drawable.ic_school);
-//            favoriteButton.setIconResource(R.drawable.ic_favorite);
-//            profileButton.setIconResource(R.drawable.ic_person_active);
             ProfileFragment setting = new ProfileFragment();
             getSupportFragmentManager().beginTransaction().replace(R.id.frag,setting).commit();
 

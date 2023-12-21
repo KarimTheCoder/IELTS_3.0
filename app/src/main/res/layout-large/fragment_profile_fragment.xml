@@ -1,8 +1,6 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/coordinatorLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/grey100">
@@ -17,12 +15,12 @@
         app:title="Status"
         app:titleTextColor="@color/lowColor"
         />
+
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:background="@drawable/dropshadow"
-        android:layout_below="@id/profile_toolbar"
-        ></View>
+        android:layout_below="@id/profile_toolbar" />
 
 
     <ScrollView
@@ -115,7 +113,7 @@
                         fancy:fb_focusColor="@color/colorPrimaryDark"
                         fancy:fb_radius="30dp"
                         fancy:fb_text="Download Now"
-                        fancy:fb_textColor="#fff"></mehdi.sakout.fancybuttons.FancyButton>
+                        fancy:fb_textColor="#fff" />
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
@@ -172,7 +170,7 @@
 
                 android:layout_marginBottom="8dp"
 
-                ></com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar>
+                />
 
 
             <ImageView
@@ -233,7 +231,7 @@
                 fancy:fb_focusColor="#D8C9E8"
                 fancy:fb_radius="30dp"
                 fancy:fb_text="REPORT A BUG"
-                fancy:fb_textColor="@color/colorPrimary"></mehdi.sakout.fancybuttons.FancyButton>
+                fancy:fb_textColor="@color/colorPrimary" />
 
             <ImageView
                 android:id="@+id/alarm_icon"
@@ -295,7 +293,7 @@
                 fancy:fb_focusColor="@color/colorPrimary"
                 fancy:fb_radius="30dp"
                 fancy:fb_text="SET TIME"
-                fancy:fb_textColor="@color/colorPrimary"></mehdi.sakout.fancybuttons.FancyButton>
+                fancy:fb_textColor="@color/colorPrimary" />
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/alarm_switch"
