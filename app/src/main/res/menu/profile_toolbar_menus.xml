@@ -4,12 +4,12 @@
 
     <item
         android:id="@+id/menu_item_rate"
-        app:showAsAction="ifRoom"
+        app:showAsAction="always"
         android:title="Rate App"
         />
     <item
         android:id="@+id/menu_item_share"
-        app:showAsAction="ifRoom"
+        app:showAsAction="always"
         android:title="Share"
          />
 
@@ -17,6 +17,6 @@
         android:id="@+id/profile_menu_settings"
         android:title="Settings"
         android:icon="@drawable/ic_setting"
-        app:showAsAction="ifRoom" />
+        app:showAsAction="always" />
 
 </menu>

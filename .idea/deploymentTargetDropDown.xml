@@ -2,10 +2,13 @@
 <project version="4">
   <component name="deploymentTargetDropDown">
     <value>
-      <entry key="SplashScreenTest">
+      <entry key="ActivityTest">
         <State />
       </entry>
-      <entry key="SplashScreenTest2">
+      <entry key="ButtonClickTest">
+        <State />
+      </entry>
+      <entry key="SplashScreenTest">
         <State />
       </entry>
       <entry key="app">
