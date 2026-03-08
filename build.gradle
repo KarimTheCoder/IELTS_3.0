@@ -30,14 +30,25 @@ buildscript {
 
 allprojects {
     repositories {
+        mavenCentral()
+        maven { url "https://maven.aliyun.com/repository/jcenter" }
+        maven { url "https://maven.aliyun.com/repository/public" }
+        maven { url "https://maven.aliyun.com/repository/google" }
+        google()
+        jcenter()
 
         maven {
             url 'https://maven.google.com/'
         }
+        maven { url "https://www.jitpack.io" }
+        maven { url "https://repo1.maven.org/maven2/" }
+        maven { url "https://maven.aliyun.com/repository/jcenter" }
+    }
+}
 
-        jcenter()
-        google()
-
+subprojects {
+    configurations.all {
+        exclude group: 'com.github.zurche', module: 'plain-pie'
     }
 }
 

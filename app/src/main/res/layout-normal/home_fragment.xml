@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    xmlns:plainpie="http://schemas.android.com/apk/res-auto"
+
 
     >
 
@@ -79,10 +79,10 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="@+id/imageView3"
-                    plainpie:inner_pie_padding="15"
-                    plainpie:inner_text_visibility="true"
-                    plainpie:percentage="75"
-                    plainpie:percentage_size="10" />
+
+
+
+                     />
 
 
                 <ImageView
@@ -174,10 +174,10 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="@+id/imageView2"
-                    plainpie:inner_pie_padding="15"
-                    plainpie:inner_text_visibility="true"
-                    plainpie:percentage="75"
-                    plainpie:percentage_size="10" />
+
+
+
+                     />
 
 
             </androidx.constraintlayout.widget.ConstraintLayout>
@@ -241,10 +241,10 @@
                     app:layout_constraintBottom_toBottomOf="@+id/imageView"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="@+id/imageView"
-                    plainpie:inner_pie_padding="15"
-                    plainpie:inner_text_visibility="true"
-                    plainpie:percentage="75"
-                    plainpie:percentage_size="10" />
+
+
+
+                     />
 
 
             </androidx.constraintlayout.widget.ConstraintLayout>

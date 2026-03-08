@@ -15,7 +15,6 @@ import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.train.StartTrainingActivity;
 
-import az.plainpie.PieView;
 
 /**
  * Created by Shamsul Karim on 13-Dec-16.
@@ -25,7 +24,6 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
 
 
     private CardView advanceCard,intermediateCard,beginnerCard;
-    private PieView advancePie, intermediatePie, beginnerPie;
     private SharedPreferences sp;
     private RoundCornerProgressBar homeProgress;
 
@@ -43,9 +41,6 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
         intermediateCard.setPreventCornerOverlap(false);
         beginnerCard.setPreventCornerOverlap(false);
 
-        advancePie = v.findViewById(R.id.advance_pie);
-        intermediatePie = v.findViewById(R.id.intermediate_pie);
-        beginnerPie = v.findViewById(R.id.beginner_pie);
         homeProgress = v.findViewById(R.id.home_progress);
 
 
@@ -101,15 +96,6 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
         float advancePercentage = (advanceWordLearnedSize*100)/advaceWordSize;
         float intermediatePercentage = (intermediateLearnedSize*100)/intermediateWordSize;
         float beginnerPercentage = (beginnerLearnedSize*100)/beginnerWordSize;
-
-        advancePie.setMaxPercentage(100);
-        advancePie.setPercentage(advancePercentage);
-
-        intermediatePie.setMaxPercentage(100);
-        intermediatePie.setPercentage(intermediatePercentage);
-
-        beginnerPie.setMaxPercentage(100);
-        beginnerPie.setPercentage(beginnerPercentage);
 
         homeProgress.setProgressBackgroundColor(R.color.deepGrey);
         homeProgress.setProgressColor(R.color.colorPrimary);
