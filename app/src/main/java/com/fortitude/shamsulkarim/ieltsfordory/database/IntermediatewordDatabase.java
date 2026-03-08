@@ -65,6 +65,24 @@ public class IntermediatewordDatabase extends SQLiteOpenHelper{
 
     }
 
+    public void insertDataInBulk(int startIndex, int endIndex) {
+        SQLiteDatabase db = this.getWritableDatabase();
+        db.beginTransaction();
+        try {
+            ContentValues cv = new ContentValues();
+            for (int i = startIndex; i < endIndex; i++) {
+                cv.clear();
+                cv.put(COL2, String.valueOf(i));
+                cv.put(COL3, "false");
+                cv.put(COL4, "false");
+                db.insert(TABLE_NAME, null, cv);
+            }
+            db.setTransactionSuccessful();
+        } finally {
+            db.endTransaction();
+        }
+    }
+
     public Cursor getData(){
         SQLiteDatabase db = this.getWritableDatabase();
         return db.rawQuery("select * from "+TABLE_NAME,null);
