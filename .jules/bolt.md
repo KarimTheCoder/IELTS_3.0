@@ -1,0 +1,3 @@
+## 2026-03-08 - Avoid Font Parsing in Recycler ViewHolder
+**Learning:** `Typeface.createFromAsset()` involves expensive disk I/O and font parsing. Calling it inside `onCreateViewHolder` or the `ViewHolder` constructor in a `RecyclerView` adapter forces the main thread to synchronously read from disk for every new row item created, causing significant UI stuttering and frame drops during scrolling.
+**Action:** Always load `Typeface` (and other heavy resources like `TextToSpeech` instances, when possible) once per Adapter instance (e.g., in the Adapter's constructor) or use a static singleton cache, and pass the reference to the `ViewHolder` to reuse it across all rows.

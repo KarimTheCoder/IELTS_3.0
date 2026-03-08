@@ -44,12 +44,15 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
     String[] languageName = {"","spanish","hindi","bengali"};
     int languageId, favoriteCount;
 
-
+    Typeface ABeeZee;
+    Typeface ABeeZeeItalic;
 
     public IntermediateAdapter(Context context, ArrayList<Object> words) {
         this.context = context;
         this.words = words;
         this.filterList = words;
+        this.ABeeZee = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Regular.ttf");
+        this.ABeeZeeItalic = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Italic.ttf");
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
 
         if(!sp.contains("favoriteCountProfile")){
@@ -235,8 +238,6 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
 
         public WordViewHolder(View itemView) {
             super(itemView);
-            Typeface ABeeZee = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Regular.ttf");
-            Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
 
 
             englishLanguage = (TextView)itemView.findViewById(R.id.card_language);
