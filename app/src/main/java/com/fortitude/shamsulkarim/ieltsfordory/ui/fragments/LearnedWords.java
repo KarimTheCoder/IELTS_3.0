@@ -514,11 +514,11 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         String[] intermediateExampleArray1 = getResources().getStringArray(R.array.intermediate_example1);
         String[] intermediateExampleArray2 = getResources().getStringArray(R.array.intermediate_example2);
         String[] intermediateExampleArray3 = getResources().getStringArray(R.array.intermediate_example3);
-        String[] extraArray = new String[getResources().getStringArray(R.array.intermediate_words).length];
+        String[] extraArray = new String[intermediateWordArray.length];
 
         if(languageId == 0){
 
-            for(int i = 0; i < getResources().getStringArray(R.array.intermediate_words).length; i++){
+            for(int i = 0; i < intermediateWordArray.length; i++){
 
 
                 extraArray[i] = "";
