@@ -126,7 +126,17 @@ public class IntermediatewordDatabase extends SQLiteOpenHelper{
         return cnt;
     }
 
+    public void beginTransaction() {
+        this.getWritableDatabase().beginTransaction();
+    }
 
+    public void setTransactionSuccessful() {
+        this.getWritableDatabase().setTransactionSuccessful();
+    }
+
+    public void endTransaction() {
+        this.getWritableDatabase().endTransaction();
+    }
 
 }
 
