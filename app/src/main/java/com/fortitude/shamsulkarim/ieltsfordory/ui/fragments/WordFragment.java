@@ -45,7 +45,6 @@ public class WordFragment extends Fragment {
     IntermediatewordDatabase intermediatewordDatabase;
     AdvancedWordDatabase advancedWordDatabase;
     SharedPreferences sp;
-    boolean connected = false;
     int languageId;
     Spinner spinner;
     int beginnerPos;
@@ -337,38 +336,11 @@ public class WordFragment extends Fragment {
         int[] favNum = intermediateFavoriteWordChecker();
         int intermediateLen = getResources().getStringArray(R.array.intermediate_words).length;
 
-        int word = intermediateWordArray.length;
-        int translation = intermediateTranslationArray.length;
-        int pronunciation = intermediatePronunciationArray.length;
-        int grammar = intermediateGrammarArray.length;
-        int example = intermediateExampleArray1.length;
-
-     //  Toast.makeText(getContext(),"extraArray "+extraArray.length+" word: "+ word+" translation: "+translation+" pronunciation: "+pronunciation+" grammar: "+ grammar+" example: "+example,Toast.LENGTH_LONG).show();
-
-
-
         for (int i = 0; i < intermediateLen-1; i++) {
 
            words.add(new Word(intermediateWordArray[i], intermediateTranslationArray[i], extraArray[i], intermediatePronunciationArray[i], intermediateGrammarArray[i], intermediateExampleArray1[i], "intermediate", favNum[i],i));
 
         }
-
-
-
-        if (connected) {
-
-//            addNativeExpressAds();
-
-        }
-
-
-        if (connected) {
-
-
-//            setUpAndLoadNativeExpressAds();
-        }
-
-
 
     }
     private void advanceWordInitialization(View v) {
@@ -410,21 +382,6 @@ public class WordFragment extends Fragment {
             words.add(new Word(advanceWordArray[i], advanceTranslationArray[i], extraArray[i], advancePronunciationArray[i], advanceGrammarArray[i], advanceExampleArray1[i], "advance", favNum[i],i));
 
         }
-
-        if (connected) {
-
-//            addNativeExpressAds();
-
-        }
-
-
-
-        if (connected) {
-
-
-//            setUpAndLoadNativeExpressAds();
-        }
-
 
     }
 
