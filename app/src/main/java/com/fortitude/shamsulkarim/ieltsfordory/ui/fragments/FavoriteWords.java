@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
+import android.util.Log;
 import androidx.annotation.Nullable;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
@@ -125,7 +126,7 @@ public class FavoriteWords extends Fragment  {
                 super.onScrolled(recyclerView, dx, dy);
 
                 if (dy > 0) {
-                    System.out.println("Scrolled Downwards");
+                    Log.d("FavoriteWords", "Scrolled Downwards");
                     fabAnimation(false);
 
                     if(isFabOptionOn){
@@ -136,13 +137,13 @@ public class FavoriteWords extends Fragment  {
 
 
                 } else if (dy < 0) {
-                    System.out.println("Scrolled Upwards");
+                    Log.d("FavoriteWords", "Scrolled Upwards");
                     fabAnimation(true);
 
 
                 } else {
 
-                    System.out.println("No Vertical Scrolled");
+                    Log.d("FavoriteWords", "No Vertical Scrolled");
                 }
             }
         });
