@@ -109,12 +109,7 @@ public class SplashScreen extends AppCompatActivity {
             @Override
             public void run() {
 
-
-
-//                if(sp.getBoolean("skip",false)){
-
                 if(!sp.contains("language")){
-
 
                     startActivity(new Intent(getApplicationContext(), ChooseLanguageActivity.class));
 
@@ -122,13 +117,6 @@ public class SplashScreen extends AppCompatActivity {
                 else {
                     startActivity(new Intent(getApplicationContext(), MainActivity.class));
                 }
-
-
-//                }else {
-//                    startActivity(new Intent(getApplicationContext(), SignInActivity.class));
-//
-//
-//                }
 
                 finish();
             }
