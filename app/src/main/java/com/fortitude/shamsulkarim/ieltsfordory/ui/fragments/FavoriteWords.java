@@ -241,8 +241,8 @@ public class FavoriteWords extends Fragment  {
         String[] advanceSecondTranslation = new String[getResources().getStringArray(R.array.advanced_words).length];
 
         if(languageId == 0){
-
-            for(int i = 0; i < getResources().getStringArray(R.array.beginner_words).length; i++){
+            int beginnerWordsLength = getResources().getStringArray(R.array.beginner_words).length;
+            for(int i = 0; i < beginnerWordsLength; i++){
 
 
                 beginnerSecondTranslation[i] = "";
