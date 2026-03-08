@@ -104,6 +104,16 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
         return true;
     }
 
+    public boolean clearAllFav(){
+
+        SQLiteDatabase db = this.getWritableDatabase();
+        ContentValues cv = new ContentValues();
+        cv.put(COL3, "False");
+        db.update(TABLE_NAME, cv, null, null);
+
+        return true;
+    }
+
     public boolean updateFav(String id, String fav){
 
         SQLiteDatabase db = this.getWritableDatabase();

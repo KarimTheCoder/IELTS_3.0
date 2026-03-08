@@ -385,9 +385,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             int advanceSize = sp.getInt("advance",getResources().getStringArray(R.array.advanced_words).length);
             // cleaning database
 
-            for(int i = 0; i < advanceSize; i++){
-                advanceDatabase.updateFav(""+(i+1),"False");
-            }
+            advanceDatabase.clearAllFav();
 
             // adding new data
 
@@ -416,9 +414,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             int intermediateSize = sp.getInt("intermediate",getResources().getStringArray(R.array.intermediate_words).length);
             // cleaning database
 
-            for(int i = 0; i < intermediateSize; i++){
-                intermediateDatabase.updateFav(""+(i+1),"False");
-            }
+            intermediateDatabase.clearAllFav();
 
             // adding new data
 
@@ -448,9 +444,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             int beginnerSize = sp.getInt("beginner",getResources().getStringArray(R.array.beginner_words).length);
             // cleaning database
 
-            for(int i = 0; i < beginnerSize; i++){
-                beginnerDatabase.updateFav(""+(i+1),"False");
-            }
+            beginnerDatabase.clearAllFav();
 
             // adding new data
 
