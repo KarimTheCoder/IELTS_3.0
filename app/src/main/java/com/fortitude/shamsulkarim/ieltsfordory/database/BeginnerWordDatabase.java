@@ -129,6 +129,21 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
 
 
 
+
+    public void beginTransaction() {
+        SQLiteDatabase db = this.getWritableDatabase();
+        db.beginTransaction();
+    }
+
+    public void setTransactionSuccessful() {
+        SQLiteDatabase db = this.getWritableDatabase();
+        db.setTransactionSuccessful();
+    }
+
+    public void endTransaction() {
+        SQLiteDatabase db = this.getWritableDatabase();
+        db.endTransaction();
+    }
 }
 
 
