@@ -518,7 +518,7 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
 
         if(languageId == 0){
 
-            for(int i = 0; i < getResources().getStringArray(R.array.intermediate_words).length; i++){
+            for(int i = 0; i < extraArray.length; i++){
 
 
                 extraArray[i] = "";

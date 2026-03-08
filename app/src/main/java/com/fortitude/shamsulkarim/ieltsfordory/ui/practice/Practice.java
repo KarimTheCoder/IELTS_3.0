@@ -975,7 +975,7 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
         if(languageId == 0){
 
-            for(int i = 0; i < getResources().getStringArray(R.array.beginner_words).length; i++){
+            for(int i = 0; i < beginnerSecondTranslation.length; i++){
 
 
                 beginnerSecondTranslation[i] = "";
