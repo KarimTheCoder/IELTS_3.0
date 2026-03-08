@@ -5,7 +5,11 @@ buildscript {
         agp_version = '8.1.4'
     }
     repositories {
-        jcenter()
+        google()
+        mavenCentral()
+        maven {
+            url 'https://jitpack.io'
+        }
         maven {
             url 'https://maven.google.com/'
             name 'Google'
@@ -13,7 +17,6 @@ buildscript {
         maven {
             url 'https://maven.fabric.io/public'
         }
-        google()
 
 
     }
@@ -31,12 +34,14 @@ buildscript {
 allprojects {
     repositories {
 
+        google()
+        mavenCentral()
+        maven {
+            url 'https://jitpack.io'
+        }
         maven {
             url 'https://maven.google.com/'
         }
-
-        jcenter()
-        google()
 
     }
 }
