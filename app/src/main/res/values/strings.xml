@@ -9,6 +9,12 @@
     <string name="rate_string">If you are enjoying this app, please click here to give us a rating, it will help us a lot :)</string>
     <string name="default_web_client_id">316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com</string>
 
+    <string name="nav_home">Home</string>
+    <string name="nav_words">Words</string>
+    <string name="nav_learned">Learned Words</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+
     <string-array name="spinner_options">
 
 

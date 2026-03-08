@@ -66,12 +66,13 @@ public class BeginnerWordDatabase extends SQLiteOpenHelper{
 
     }
 
-    public void insertMultipleData(int start, int end, String fav, String learned) {
+    public void insertBulkData(int start, int end, String fav, String learned) {
         SQLiteDatabase db = this.getWritableDatabase();
         db.beginTransaction();
         try {
             ContentValues cv = new ContentValues();
             for (int i = start; i < end; i++) {
+                cv.clear();
                 cv.put(COL2, "" + i);
                 cv.put(COL3, fav);
                 cv.put(COL4, learned);
