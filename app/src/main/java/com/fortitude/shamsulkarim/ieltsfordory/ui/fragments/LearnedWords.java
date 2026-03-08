@@ -16,6 +16,7 @@ import androidx.appcompat.widget.Toolbar;
 
 import android.view.LayoutInflater;
 import android.view.View;
+import android.util.Log;
 import android.view.ViewGroup;
 import android.widget.AdapterView;
 import android.widget.ImageView;
@@ -135,7 +136,7 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
                 super.onScrolled(recyclerView, dx, dy);
 
                 if (dy > 0) {
-                    System.out.println("Scrolled Downwards");
+                    Log.d("LearnedWords", "Scrolled Downwards");
                     fabAnimation(false);
 
                     if(isShowingFabOption){
@@ -147,13 +148,13 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
 
 
                 } else if (dy < 0) {
-                    System.out.println("Scrolled Upwards");
+                    Log.d("LearnedWords", "Scrolled Upwards");
                     fabAnimation(true);
 
 
                 } else {
 
-                    System.out.println("No Vertical Scrolled");
+                    Log.d("LearnedWords", "No Vertical Scrolled");
                 }
             }
         });
