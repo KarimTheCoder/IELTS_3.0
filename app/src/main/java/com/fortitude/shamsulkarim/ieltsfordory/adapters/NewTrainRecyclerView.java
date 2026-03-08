@@ -176,8 +176,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
                         @Override
                         public void onSuccess(byte[] bytes) {
-                            // Use the bytes to display the image
-                            //String path= Environment.getExternalStorageDirectory()+"/"+editTextName.getText().toString();
                             bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.length);
                             imageViewHolder.image.setImageBitmap(bitmap);
 
