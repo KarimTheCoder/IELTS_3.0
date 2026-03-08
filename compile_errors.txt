@@ -1,0 +1,379 @@
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:3: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:4: error: package android.content does not exist
+import android.content.SharedPreferences;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:6: error: package androidx.core.content does not exist
+import androidx.core.content.ContextCompat;
+                            ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:7: error: package androidx.recyclerview.widget does not exist
+import androidx.recyclerview.widget.RecyclerView;
+                                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:8: error: package android.view does not exist
+import android.view.LayoutInflater;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:9: error: package android.view does not exist
+import android.view.View;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:10: error: package android.view does not exist
+import android.view.ViewGroup;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:11: error: package android.widget does not exist
+import android.widget.ImageView;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:12: error: package android.widget does not exist
+import android.widget.TextView;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:15: error: cannot find symbol
+import com.fortitude.shamsulkarim.ieltsfordory.R;
+                                              ^
+  symbol:   class R
+  location: package com.fortitude.shamsulkarim.ieltsfordory
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:16: error: package com.muddzdev.styleabletoastlibrary does not exist
+import com.muddzdev.styleabletoastlibrary.StyleableToast;
+                                         ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:24: error: package RecyclerView does not exist
+public class LanguageAdapter extends RecyclerView.Adapter<LanguageAdapter.LanguageViewHolder> {
+                                                 ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:56: error: package RecyclerView does not exist
+    public class LanguageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener{
+                                                        ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:56: error: package View does not exist
+    public class LanguageViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener{
+                                                                                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/model/Language.java:3: error: cannot find symbol
+import com.fortitude.shamsulkarim.ieltsfordory.R;
+                                              ^
+  symbol:   class R
+  location: package com.fortitude.shamsulkarim.ieltsfordory
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:34: error: cannot find symbol
+    public LanguageViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+                                                 ^
+  symbol:   class ViewGroup
+  location: class LanguageAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:58: error: cannot find symbol
+        ImageView flag;
+        ^
+  symbol:   class ImageView
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:59: error: cannot find symbol
+        TextView languageName;
+        ^
+  symbol:   class TextView
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:60: error: cannot find symbol
+        SharedPreferences sp;
+        ^
+  symbol:   class SharedPreferences
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:61: error: cannot find symbol
+        Context ctx;
+        ^
+  symbol:   class Context
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:63: error: cannot find symbol
+        public LanguageViewHolder(View itemView) {
+                                  ^
+  symbol:   class View
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/LanguageAdapter.java:77: error: cannot find symbol
+        public void onClick(View v) {
+                            ^
+  symbol:   class View
+  location: class LanguageAdapter.LanguageViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:3: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:4: error: package android.content does not exist
+import android.content.SharedPreferences;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:5: error: package android.database does not exist
+import android.database.Cursor;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:6: error: package android.graphics does not exist
+import android.graphics.Typeface;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:7: error: package android.speech.tts does not exist
+import android.speech.tts.TextToSpeech;
+                         ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:8: error: package androidx.cardview.widget does not exist
+import androidx.cardview.widget.CardView;
+                               ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:9: error: package androidx.recyclerview.widget does not exist
+import androidx.recyclerview.widget.RecyclerView;
+                                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:10: error: package android.view does not exist
+import android.view.LayoutInflater;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:11: error: package android.view does not exist
+import android.view.View;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:12: error: package android.view does not exist
+import android.view.ViewGroup;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:13: error: package android.widget does not exist
+import android.widget.Filter;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:14: error: package android.widget does not exist
+import android.widget.Filterable;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:15: error: package android.widget does not exist
+import android.widget.TextView;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:17: error: cannot find symbol
+import com.fortitude.shamsulkarim.ieltsfordory.R;
+                                              ^
+  symbol:   class R
+  location: package com.fortitude.shamsulkarim.ieltsfordory
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:28: error: package mehdi.sakout.fancybuttons does not exist
+import mehdi.sakout.fancybuttons.FancyButton;
+                                ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:34: error: package RecyclerView does not exist
+public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
+                                                         ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:34: error: cannot find symbol
+public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
+                                                                                                      ^
+  symbol: class Filterable
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:34: error: package RecyclerView does not exist
+public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
+                                                                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/filters/CustomFilter.java:3: error: package android.widget does not exist
+import android.widget.Filter;
+                     ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/filters/CustomFilter.java:14: error: cannot find symbol
+public class CustomFilter extends Filter {
+                                  ^
+  symbol: class Filter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:38: error: cannot find symbol
+    Context context;
+    ^
+  symbol:   class Context
+  location: class WordRecyclerViewAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:41: error: cannot find symbol
+    SharedPreferences sp;
+    ^
+  symbol:   class SharedPreferences
+  location: class WordRecyclerViewAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:3: error: package android.content does not exist
+import android.content.ContentValues;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:4: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:5: error: package android.database does not exist
+import android.database.Cursor;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:6: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteDatabase;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:7: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteOpenHelper;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:13: error: cannot find symbol
+public class BeginnerWordDatabase extends SQLiteOpenHelper{
+                                          ^
+  symbol: class SQLiteOpenHelper
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:3: error: package android.content does not exist
+import android.content.ContentValues;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:4: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:5: error: package android.database does not exist
+import android.database.Cursor;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:6: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteDatabase;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:7: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteOpenHelper;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:13: error: cannot find symbol
+public class IntermediatewordDatabase extends SQLiteOpenHelper{
+                                              ^
+  symbol: class SQLiteOpenHelper
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:3: error: package android.content does not exist
+import android.content.ContentValues;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:4: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:5: error: package android.database does not exist
+import android.database.Cursor;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:6: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteDatabase;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:7: error: package android.database.sqlite does not exist
+import android.database.sqlite.SQLiteOpenHelper;
+                              ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:13: error: cannot find symbol
+public class AdvancedWordDatabase extends SQLiteOpenHelper{
+                                          ^
+  symbol: class SQLiteOpenHelper
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:52: error: cannot find symbol
+    public WordRecyclerViewAdapter(Context context, ArrayList<Object> words) {
+                                   ^
+  symbol:   class Context
+  location: class WordRecyclerViewAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:79: error: cannot find symbol
+    public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+                                                      ^
+  symbol:   class ViewGroup
+  location: class WordRecyclerViewAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:79: error: package RecyclerView does not exist
+    public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:114: error: package RecyclerView does not exist
+    public void onBindViewHolder(RecyclerView.ViewHolder holder, int position) {
+                                             ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:249: error: cannot find symbol
+    public Filter getFilter() {
+           ^
+  symbol:   class Filter
+  location: class WordRecyclerViewAdapter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:32: error: cannot find symbol
+    public AdvancedWordDatabase(Context context) {
+                                ^
+  symbol:   class Context
+  location: class AdvancedWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:37: error: cannot find symbol
+    public void onCreate(SQLiteDatabase db) {
+                         ^
+  symbol:   class SQLiteDatabase
+  location: class AdvancedWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:44: error: cannot find symbol
+    public void onUpgrade(SQLiteDatabase db, int i, int i1) {
+                          ^
+  symbol:   class SQLiteDatabase
+  location: class AdvancedWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/AdvancedWordDatabase.java:67: error: cannot find symbol
+    public Cursor getData(){
+           ^
+  symbol:   class Cursor
+  location: class AdvancedWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:33: error: cannot find symbol
+    public IntermediatewordDatabase(Context context) {
+                                    ^
+  symbol:   class Context
+  location: class IntermediatewordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:38: error: cannot find symbol
+    public void onCreate(SQLiteDatabase db) {
+                         ^
+  symbol:   class SQLiteDatabase
+  location: class IntermediatewordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:45: error: cannot find symbol
+    public void onUpgrade(SQLiteDatabase db, int i, int i1) {
+                          ^
+  symbol:   class SQLiteDatabase
+  location: class IntermediatewordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/IntermediatewordDatabase.java:68: error: cannot find symbol
+    public Cursor getData(){
+           ^
+  symbol:   class Cursor
+  location: class IntermediatewordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:34: error: cannot find symbol
+    public BeginnerWordDatabase(Context context) {
+                                ^
+  symbol:   class Context
+  location: class BeginnerWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:39: error: cannot find symbol
+    public void onCreate(SQLiteDatabase db) {
+                         ^
+  symbol:   class SQLiteDatabase
+  location: class BeginnerWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:46: error: cannot find symbol
+    public void onUpgrade(SQLiteDatabase db, int i, int i1) {
+                          ^
+  symbol:   class SQLiteDatabase
+  location: class BeginnerWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/database/BeginnerWordDatabase.java:69: error: cannot find symbol
+    public Cursor getData(){
+           ^
+  symbol:   class Cursor
+  location: class BeginnerWordDatabase
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/filters/CustomFilter.java:31: error: cannot find symbol
+    protected FilterResults performFiltering(CharSequence constraint) {
+              ^
+  symbol:   class FilterResults
+  location: class CustomFilter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/filters/CustomFilter.java:67: error: cannot find symbol
+    protected void publishResults(CharSequence constraint, FilterResults results) {
+                                                           ^
+  symbol:   class FilterResults
+  location: class CustomFilter
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:260: error: package RecyclerView does not exist
+    class WordViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener, TextToSpeech.OnInitListener{
+                                             ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:260: error: package View does not exist
+    class WordViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener, TextToSpeech.OnInitListener{
+                                                                        ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:260: error: package TextToSpeech does not exist
+    class WordViewHolder extends RecyclerView.ViewHolder implements View.OnClickListener, TextToSpeech.OnInitListener{
+                                                                                                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:265: error: cannot find symbol
+       TextView wordView,translationView, grammarView, exampleView1, secondTranslation, secondLanguage, englishLanguage;
+       ^
+  symbol:   class TextView
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:266: error: cannot find symbol
+        FancyButton favorite, speaker;
+        ^
+  symbol:   class FancyButton
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:267: error: cannot find symbol
+        TextToSpeech tts;
+        ^
+  symbol:   class TextToSpeech
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:268: error: cannot find symbol
+        CardView cardView;
+        ^
+  symbol:   class CardView
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:271: error: cannot find symbol
+        public WordViewHolder(View itemView) {
+                              ^
+  symbol:   class View
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:308: error: cannot find symbol
+        public void onClick(View view) {
+                            ^
+  symbol:   class View
+  location: class WordRecyclerViewAdapter.WordViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:389: error: package RecyclerView does not exist
+    public static class NativeExpressAdViewHolder extends RecyclerView.ViewHolder{
+                                                                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/WordRecyclerViewAdapter.java:392: error: cannot find symbol
+        public NativeExpressAdViewHolder(View itemView) {
+                                         ^
+  symbol:   class View
+  location: class NativeExpressAdViewHolder
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:3: error: package android.content does not exist
+import android.content.Context;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:4: error: package android.content does not exist
+import android.content.SharedPreferences;
+                      ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:5: error: package android.graphics does not exist
+import android.graphics.Typeface;
+                       ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:6: error: package android.speech.tts does not exist
+import android.speech.tts.TextToSpeech;
+                         ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:7: error: package androidx.cardview.widget does not exist
+import androidx.cardview.widget.CardView;
+                               ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:8: error: package androidx.recyclerview.widget does not exist
+import androidx.recyclerview.widget.RecyclerView;
+                                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:9: error: package android.view does not exist
+import android.view.LayoutInflater;
+                   ^
+app/src/main/java/com/fortitude/shamsulkarim/ieltsfordory/adapters/FavoriteRecyclerViewAdapter.java:10: error: package android.view does not exist
+import android.view.View;
+                   ^
+100 errors
+only showing the first 100 errors, of 2983 total; use -Xmaxerrs if you would like to see more

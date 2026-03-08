@@ -790,12 +790,18 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                 if(savedBeginnerFav.size() > 0){
 
-                    for(int i = 0; i < savedBeginnerFav.size(); i++){
+                    try {
+                        beginnerDatabase.getWritableDatabase().beginTransaction();
+                        for(int i = 0; i < savedBeginnerFav.size(); i++){
 
-                        int begi = savedBeginnerFav.get(i)+1;
+                            int begi = savedBeginnerFav.get(i)+1;
 
-                        beginnerDatabase.updateFav(""+begi,"True");
+                            beginnerDatabase.updateFav(""+begi,"True");
 
+                        }
+                        beginnerDatabase.getWritableDatabase().setTransactionSuccessful();
+                    } finally {
+                        beginnerDatabase.getWritableDatabase().endTransaction();
                     }
 
 
@@ -803,26 +809,38 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                 if(savedIntermediateFav.size() > 0){
 
-                    for(int j = 0; j < savedIntermediateFav.size(); j++){
+                    try {
+                        intermediateDatabase.getWritableDatabase().beginTransaction();
+                        for(int j = 0; j < savedIntermediateFav.size(); j++){
 
-                        int inte = savedIntermediateFav.get(j)+1;
+                            int inte = savedIntermediateFav.get(j)+1;
 
-                        intermediateDatabase.updateFav(""+inte,"True");
+                            intermediateDatabase.updateFav(""+inte,"True");
 
 
+                        }
+                        intermediateDatabase.getWritableDatabase().setTransactionSuccessful();
+                    } finally {
+                        intermediateDatabase.getWritableDatabase().endTransaction();
                     }
 
                 }
 
                 if(savedAdvanceFav.size() > 0){
 
-                    for(int k = 0; k < savedAdvanceFav.size(); k++){
+                    try {
+                        advanceDatabase.getWritableDatabase().beginTransaction();
+                        for(int k = 0; k < savedAdvanceFav.size(); k++){
 
-                        int adva = savedAdvanceFav.get(k)+1;
-                        advanceDatabase.updateFav(""+adva,"True");
+                            int adva = savedAdvanceFav.get(k)+1;
+                            advanceDatabase.updateFav(""+adva,"True");
 
 
 
+                        }
+                        advanceDatabase.getWritableDatabase().setTransactionSuccessful();
+                    } finally {
+                        advanceDatabase.getWritableDatabase().endTransaction();
                     }
 
                 }
@@ -853,26 +871,30 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         if(key.equalsIgnoreCase("advanceFavCount")){
 
             int advanceSize = sp.getInt("advance",getResources().getStringArray(R.array.advanced_words).length);
-            // cleaning database
 
-            for(int i = 0; i < advanceSize; i++){
-                advanceDatabase.updateFav(""+(i+1),"False");
-            }
-
-            // adding new data
-
-            newDataList = builderToNums(new StringBuilder(newData));
-            if(newDataList.size() > 0){
-
-                for(int k = 0; k < newDataList.size(); k++){
-
-                    int adva = newDataList.get(k)+1;
-                    advanceDatabase.updateFav(""+adva,"True");
-
-
-
+            try {
+                advanceDatabase.getWritableDatabase().beginTransaction();
+                // cleaning database
+                for(int i = 0; i < advanceSize; i++){
+                    advanceDatabase.updateFav(""+(i+1),"False");
                 }
 
+                // adding new data
+
+                newDataList = builderToNums(new StringBuilder(newData));
+                if(newDataList.size() > 0){
+
+                    for(int k = 0; k < newDataList.size(); k++){
+
+                        int adva = newDataList.get(k)+1;
+                        advanceDatabase.updateFav(""+adva,"True");
+
+                    }
+
+                }
+                advanceDatabase.getWritableDatabase().setTransactionSuccessful();
+            } finally {
+                advanceDatabase.getWritableDatabase().endTransaction();
             }
 
             //Toast.makeText(getApplicationContext(),"advance favorite synced", Toast.LENGTH_SHORT).show();
@@ -883,26 +905,30 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         if(key.equalsIgnoreCase("intermediateFavCount")){
 
             int intermediateSize = sp.getInt("intermediate",getResources().getStringArray(R.array.intermediate_words).length);
-            // cleaning database
 
-            for(int i = 0; i < intermediateSize; i++){
-                intermediateDatabase.updateFav(""+(i+1),"False");
-            }
-
-            // adding new data
-
-            newDataList = builderToNums(new StringBuilder(newData));
-            if(newDataList.size() > 0){
-
-                for(int k = 0; k < newDataList.size(); k++){
-
-                    int adva = newDataList.get(k)+1;
-                    intermediateDatabase.updateFav(""+adva,"True");
-
-
-
+            try {
+                intermediateDatabase.getWritableDatabase().beginTransaction();
+                // cleaning database
+                for(int i = 0; i < intermediateSize; i++){
+                    intermediateDatabase.updateFav(""+(i+1),"False");
                 }
 
+                // adding new data
+
+                newDataList = builderToNums(new StringBuilder(newData));
+                if(newDataList.size() > 0){
+
+                    for(int k = 0; k < newDataList.size(); k++){
+
+                        int adva = newDataList.get(k)+1;
+                        intermediateDatabase.updateFav(""+adva,"True");
+
+                    }
+
+                }
+                intermediateDatabase.getWritableDatabase().setTransactionSuccessful();
+            } finally {
+                intermediateDatabase.getWritableDatabase().endTransaction();
             }
             //Toast.makeText(getApplicationContext(),"intermediate favorite synced", Toast.LENGTH_SHORT).show();
 
@@ -914,26 +940,30 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         if(key.equalsIgnoreCase("beginnerFavCount")){
 
             int beginnerSize = sp.getInt("beginner",getResources().getStringArray(R.array.beginner_words).length);
-            // cleaning database
 
-            for(int i = 0; i < beginnerSize; i++){
-                beginnerDatabase.updateFav(""+(i+1),"False");
-            }
-
-            // adding new data
-
-            newDataList = builderToNums(new StringBuilder(newData));
-            if(newDataList.size() > 0){
-
-                for(int k = 0; k < newDataList.size(); k++){
-
-                    int adva = newDataList.get(k)+1;
-                    beginnerDatabase.updateFav(""+adva,"True");
-
-
-
+            try {
+                beginnerDatabase.getWritableDatabase().beginTransaction();
+                // cleaning database
+                for(int i = 0; i < beginnerSize; i++){
+                    beginnerDatabase.updateFav(""+(i+1),"False");
                 }
 
+                // adding new data
+
+                newDataList = builderToNums(new StringBuilder(newData));
+                if(newDataList.size() > 0){
+
+                    for(int k = 0; k < newDataList.size(); k++){
+
+                        int adva = newDataList.get(k)+1;
+                        beginnerDatabase.updateFav(""+adva,"True");
+
+                    }
+
+                }
+                beginnerDatabase.getWritableDatabase().setTransactionSuccessful();
+            } finally {
+                beginnerDatabase.getWritableDatabase().endTransaction();
             }
             //Toast.makeText(getApplicationContext(),"beginner favorite synced", Toast.LENGTH_SHORT).show();
 
