@@ -353,23 +353,6 @@ public class WordFragment extends Fragment {
 
         }
 
-
-
-        if (connected) {
-
-//            addNativeExpressAds();
-
-        }
-
-
-        if (connected) {
-
-
-//            setUpAndLoadNativeExpressAds();
-        }
-
-
-
     }
     private void advanceWordInitialization(View v) {
 
@@ -410,21 +393,6 @@ public class WordFragment extends Fragment {
             words.add(new Word(advanceWordArray[i], advanceTranslationArray[i], extraArray[i], advancePronunciationArray[i], advanceGrammarArray[i], advanceExampleArray1[i], "advance", favNum[i],i));
 
         }
-
-        if (connected) {
-
-//            addNativeExpressAds();
-
-        }
-
-
-
-        if (connected) {
-
-
-//            setUpAndLoadNativeExpressAds();
-        }
-
 
     }
 
