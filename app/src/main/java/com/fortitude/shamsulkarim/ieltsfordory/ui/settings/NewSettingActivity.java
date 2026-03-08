@@ -240,11 +240,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 @Override
                 public void onChildChanged(DataSnapshot dataSnapshot, String s) {
 
-//                if(dataSnapshot.exists()) {
                     String data = dataSnapshot.getValue(String.class);
                     String key  = dataSnapshot.getKey();
-
-                   // Toast.makeText(getApplicationContext(),key+" "+ data, Toast.LENGTH_SHORT).show();
 
                     // if key equals to favorite
                     if( key.equalsIgnoreCase("advanceFavCount") || key.equalsIgnoreCase("intermediateFavCount") || key.equalsIgnoreCase("beginnerFavCount")){
