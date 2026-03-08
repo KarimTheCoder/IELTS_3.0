@@ -107,6 +107,18 @@ public class AdvancedWordDatabase extends SQLiteOpenHelper{
     }
 
 
+    public void beginTransaction() {
+        this.getWritableDatabase().beginTransaction();
+    }
+
+    public void setTransactionSuccessful() {
+        this.getWritableDatabase().setTransactionSuccessful();
+    }
+
+    public void endTransaction() {
+        this.getWritableDatabase().endTransaction();
+    }
+
     public int deleteData(String id){
         SQLiteDatabase db = this.getWritableDatabase();
 
