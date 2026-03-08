@@ -996,9 +996,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
     private void firebaseAuthWithGoogle(GoogleSignInAccount acct) {
         Log.d(TAG, "firebaseAuthWithGoogle:" + acct.getId());
-        // [START_EXCLUDE silent]
-        //showProgressDialog();
-        // [END_EXCLUDE]
 
 
         AuthCredential credential = GoogleAuthProvider.getCredential(acct.getIdToken(), null);
@@ -1013,9 +1010,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             updateUI(user);
                             Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
                             getFirebase();
-                            //progressDialog.cancel();
                             progressCompleted(true);
-                            // askToSync();
 
                         } else {
                             // If sign in fails, display a message to the user.
@@ -1023,15 +1018,11 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             Toast.makeText(NewSettingActivity.this, "Failed to sign in",
                                     Toast.LENGTH_SHORT).show();
                             updateUI(null);
-                            //progressDialog.cancel();
                             progressCompleted(true);
 
                         }
 
 
-                        // [START_EXCLUDE]
-                        // hideProgressDialog();
-                        // [END_EXCLUDE]
                     }
                 });
     }
