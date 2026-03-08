@@ -156,11 +156,7 @@ public class SplashScreen extends AppCompatActivity {
             final int beginnerWordLength = getResources().getStringArray(R.array.beginner_words).length;
             sp.edit().putInt("beginnerWordCount",beginnerWordLength).apply();
 
-            for(int i = 0; i < beginnerWordLength; i++){
-
-                beginnerDatabase.insertData(""+i,"false","false");
-
-            }
+            beginnerDatabase.bulkInsertData(0, beginnerWordLength);
 
         }
         int PREVIOUSBEGINNERCOUNT = sp.getInt("beginnerWordCount",0);
@@ -171,14 +167,7 @@ public class SplashScreen extends AppCompatActivity {
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
 
-            for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
-                beginnerDatabase.insertData(""+i,"false","false");
-
-
-
-
-            }
+            beginnerDatabase.bulkInsertData(PREVIOUSBEGINNERCOUNT, CURRENTBEGINNERCOUNT);
             sp.edit().putInt("beginnerWordCount",CURRENTBEGINNERCOUNT).apply();
 
 
@@ -206,11 +195,7 @@ public class SplashScreen extends AppCompatActivity {
             final int intermediateWordLength = getResources().getStringArray(R.array.intermediate_words).length;
             sp.edit().putInt("intermediateWordCount",intermediateWordLength).apply();
 
-            for(int i = 0; i < intermediateWordLength; i++){
-
-                intermediateDatabase.insertData(""+i,"false","false");
-
-            }
+            intermediateDatabase.bulkInsertData(0, intermediateWordLength);
 
         }
         int PREVIOUSBEGINNERCOUNT = sp.getInt("intermediateWordCount",0);
@@ -218,11 +203,7 @@ public class SplashScreen extends AppCompatActivity {
 
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
-            for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
-                intermediateDatabase.insertData(""+i,"false","false");
-
-            }
+            intermediateDatabase.bulkInsertData(PREVIOUSBEGINNERCOUNT, CURRENTBEGINNERCOUNT);
             sp.edit().putInt("intermediateWordCount",CURRENTBEGINNERCOUNT).apply();
 
 
@@ -246,11 +227,7 @@ public class SplashScreen extends AppCompatActivity {
             final int advanceWordLength = getResources().getStringArray(R.array.advanced_words).length;
             sp.edit().putInt("advanceWordCount",advanceWordLength).apply();
 
-            for(int i = 0; i < advanceWordLength; i++){
-
-                advanceDatabase.insertData(""+i,"false","false");
-
-            }
+            advanceDatabase.bulkInsertData(0, advanceWordLength);
 
         }
         int PREVIOUSBEGINNERCOUNT = sp.getInt("advanceWordCount",0);
@@ -260,14 +237,7 @@ public class SplashScreen extends AppCompatActivity {
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
 
-            for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
-                advanceDatabase.insertData(""+i,"false","false");
-
-
-
-
-            }
+            advanceDatabase.bulkInsertData(PREVIOUSBEGINNERCOUNT, CURRENTBEGINNERCOUNT);
             sp.edit().putInt("advanceWordCount",CURRENTBEGINNERCOUNT).apply();
         }
 
