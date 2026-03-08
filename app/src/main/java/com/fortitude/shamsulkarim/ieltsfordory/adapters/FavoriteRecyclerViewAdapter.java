@@ -45,9 +45,13 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
     int favoriteCount;
     String[] languageName = {"","spanish","hindi","bengali"};
 
+    Typeface ABeeZee;
+    Typeface ABeeZeeItalic;
 
     public FavoriteRecyclerViewAdapter(Context context, List<Word> words) {
         this.context = context;
+        this.ABeeZee = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Regular.ttf");
+        this.ABeeZeeItalic = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Italic.ttf");
 
         this.words = words;
         this.filterList = words;
@@ -192,8 +196,6 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
         public WordViewHolder(View itemView) {
             super(itemView);
-            Typeface ABeeZee = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Regular.ttf");
-            Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
             tts = new TextToSpeech(itemView.getContext(), this);
 
             //englishLanguage = (TextView)itemView.findViewById(R.id.favorite_second_language);
