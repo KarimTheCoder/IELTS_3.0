@@ -228,16 +228,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
 
 
     public int getItemViewType(int position) {
-
-//        if(connected){
-//            return (position %12 == 0)? AD_VIEW_TYPE: WORD_VIEW_TYPE;
-//        }else {
-
-
-
-            return WORD_VIEW_TYPE;
-//        }
-
+        return WORD_VIEW_TYPE;
     }
 
     @Override
