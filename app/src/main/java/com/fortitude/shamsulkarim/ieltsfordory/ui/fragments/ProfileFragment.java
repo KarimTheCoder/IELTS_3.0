@@ -8,7 +8,7 @@ import android.database.Cursor;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
-
+import android.util.Log;
 
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
@@ -321,7 +321,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
             sdf.applyPattern(NEW_FORMAT);
             newDateString = sdf.format(d);
         } catch (Exception e) {
-            e.printStackTrace();
+            Log.e(TAG, "Error formatting time", e);
         }
 
         return newDateString;
