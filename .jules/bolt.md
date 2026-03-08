@@ -1,0 +1,3 @@
+## 2024-05-24 - Array length caching inside loops
+**Learning:** Calling `getResources().getStringArray()` inside a loop condition is an extremely expensive operation in Android because it repeatedly queries the resource manager and allocates a new String array on each iteration.
+**Action:** Always fetch the array (or calculate its length) once outside the loop and store it in a local variable to prevent unnecessary overhead and memory allocations.
