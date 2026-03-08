@@ -85,6 +85,18 @@ public class IntermediatewordDatabase extends SQLiteOpenHelper{
         return true;
     }
 
+    public void beginTransaction() {
+        this.getWritableDatabase().beginTransaction();
+    }
+
+    public void setTransactionSuccessful() {
+        this.getWritableDatabase().setTransactionSuccessful();
+    }
+
+    public void endTransaction() {
+        this.getWritableDatabase().endTransaction();
+    }
+
     public boolean updateFav(String id, String fav){
 
         SQLiteDatabase db = this.getWritableDatabase();
