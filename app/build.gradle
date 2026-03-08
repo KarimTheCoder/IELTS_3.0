@@ -1,5 +1,10 @@
 apply plugin: 'com.android.application'
 android {
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+        }
+    }
 
     namespace "com.fortitude.shamsulkarim.ieltsfordory"
     compileSdk 34
@@ -29,7 +34,7 @@ android {
 
 repositories {
     maven {
-        url "https://jitpack.io"
+        url "https://www.jitpack.io"
     }
 }
 
@@ -74,6 +79,7 @@ dependencies {
 
 //    implementation 'com.crashlytics.sdk.android:crashlytics:2.10.1'
     testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.10.3'
     androidTestImplementation 'androidx.test.ext:junit:1.2.0-alpha02'
 }
 apply plugin: 'com.google.gms.google-services'
