@@ -71,7 +71,6 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
         initialization();
         levelPicker(level);
-        //increaseNum();
 
 
 
