@@ -180,50 +180,27 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     }
 
     private void favoriteWordChecker(){
-
-
-
         beginnerFav.clear();
-
+        Cursor beginnerRes = null;
 
         if( favoriteLevel == 0){
-            Cursor beginnerRes = beginnerDatabase.getData();
+            beginnerRes = beginnerDatabase.getData();
+        } else if( favoriteLevel == 1){
+            beginnerRes = intermediatDatabase.getData();
+        } else if( favoriteLevel == 2){
+            beginnerRes = advancedDatabase.getData();
+        }
 
-
+        if (beginnerRes != null) {
+            int count = beginnerRes.getCount();
+            if (beginnerFav instanceof ArrayList) {
+                ((ArrayList<String>) beginnerFav).ensureCapacity(count);
+            }
             while (beginnerRes.moveToNext()){
-
                 beginnerFav.add(beginnerRes.getString(2));
-
             }
+            beginnerRes.close();
         }
-
-        if( favoriteLevel == 1){
-
-            Cursor beginnerRes = intermediatDatabase.getData();
-
-
-            while (beginnerRes.moveToNext()){
-
-                beginnerFav.add(beginnerRes.getString(2));
-
-            }
-        }
-
-        if( favoriteLevel == 2){
-
-                Cursor beginnerRes = advancedDatabase.getData();
-
-
-                while (beginnerRes.moveToNext()){
-
-                    beginnerFav.add(beginnerRes.getString(2));
-
-
-            }
-        }
-
-
-
     }
 
 

@@ -465,8 +465,8 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         int advanceLearnedCount = sp.getInt("advance",0);
          ArrayList<Object> getWords = new ArrayList<>();
 
-        String[] extraArray = new String[getResources().getStringArray(R.array.advanced_words).length];
         String[] advanceWordArray = getResources().getStringArray(R.array.advanced_words);
+        String[] extraArray = new String[advanceWordArray.length];
         String[] advanceTranslationArray = getResources().getStringArray(R.array.advanced_translation);
         String[] advancePronunciationArray = getResources().getStringArray(R.array.advanced_pronunciation);
         String[] advanceGrammarArray = getResources().getStringArray(R.array.advanced_grammar);
@@ -514,11 +514,11 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         String[] intermediateExampleArray1 = getResources().getStringArray(R.array.intermediate_example1);
         String[] intermediateExampleArray2 = getResources().getStringArray(R.array.intermediate_example2);
         String[] intermediateExampleArray3 = getResources().getStringArray(R.array.intermediate_example3);
-        String[] extraArray = new String[getResources().getStringArray(R.array.intermediate_words).length];
+        String[] extraArray = new String[intermediateWordArray.length];
 
         if(languageId == 0){
 
-            for(int i = 0; i < getResources().getStringArray(R.array.intermediate_words).length; i++){
+            for(int i = 0; i < intermediateWordArray.length; i++){
 
 
                 extraArray[i] = "";
@@ -568,7 +568,7 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
         String[] beginnerExampleArray2 = getResources().getStringArray(R.array.beginner_example2);
         String[] beginnerExampleArray3 = getResources().getStringArray(R.array.beginner_example3);
 
-        String[] extraArray = new String[getResources().getStringArray(R.array.beginner_words).length];
+        String[] extraArray = new String[beginnerWordArray.length];
 
         if(languageId == 1){
 
@@ -754,108 +754,48 @@ public class LearnedWords extends Fragment implements View.OnClickListener{
     /// Favorite word checker
 
     private int[] favoriteWordChecker() {
-
-        beginnerFav.clear();
         Cursor beginnerRes = beginnerDatabase.getData();
+        int count = beginnerRes.getCount();
+        int[] favNum = new int[count];
+        int i = 0;
 
-
-        while (beginnerRes.moveToNext()) {
-
-            beginnerFav.add(beginnerRes.getString(2));
-
+        while (beginnerRes.moveToNext() && i < count) {
+            String favStr = beginnerRes.getString(2);
+            favNum[i] = (favStr != null && favStr.equalsIgnoreCase("true")) ? 1 : 0;
+            i++;
         }
-
-
-        int[] favNum = new int[beginnerFav.size()];
-
-        for (int i = 0; i < beginnerFav.size(); i++) {
-
-            if (beginnerFav.get(i).equalsIgnoreCase("true")) {
-
-                favNum[i] = 1;
-
-
-            } else {
-
-                favNum[i] = 0;
-
-            }
-
-        }
-
+        beginnerRes.close();
         return favNum;
-
-
     }
 
     private int[] intermediateFavoriteWordChecker() {
-
-        beginnerFav.clear();
         Cursor beginnerRes = intermediatewordDatabase.getData();
+        int count = beginnerRes.getCount();
+        int[] favNum = new int[count];
+        int i = 0;
 
-
-        while (beginnerRes.moveToNext()) {
-
-            beginnerFav.add(beginnerRes.getString(2));
-
+        while (beginnerRes.moveToNext() && i < count) {
+            String favStr = beginnerRes.getString(2);
+            favNum[i] = (favStr != null && favStr.equalsIgnoreCase("true")) ? 1 : 0;
+            i++;
         }
-
-
-        int[] favNum = new int[beginnerFav.size()];
-
-        for (int i = 0; i < beginnerFav.size(); i++) {
-
-            if (beginnerFav.get(i).equalsIgnoreCase("true")) {
-
-                favNum[i] = 1;
-
-
-            } else {
-
-                favNum[i] = 0;
-
-            }
-
-        }
-
+        beginnerRes.close();
         return favNum;
-
-
     }
 
     private int[] advanceFavoriteWordChecker() {
-
-        beginnerFav.clear();
         Cursor beginnerRes = advancedWordDatabase.getData();
+        int count = beginnerRes.getCount();
+        int[] favNum = new int[count];
+        int i = 0;
 
-
-        while (beginnerRes.moveToNext()) {
-
-            beginnerFav.add(beginnerRes.getString(2));
-
+        while (beginnerRes.moveToNext() && i < count) {
+            String favStr = beginnerRes.getString(2);
+            favNum[i] = (favStr != null && favStr.equalsIgnoreCase("true")) ? 1 : 0;
+            i++;
         }
-
-
-        int[] favNum = new int[beginnerFav.size()];
-
-        for (int i = 0; i < beginnerFav.size(); i++) {
-
-            if (beginnerFav.get(i).equalsIgnoreCase("true")) {
-
-                favNum[i] = 1;
-
-
-            } else {
-
-                favNum[i] = 0;
-
-            }
-
-        }
-
+        beginnerRes.close();
         return favNum;
-
-
     }
 
 
