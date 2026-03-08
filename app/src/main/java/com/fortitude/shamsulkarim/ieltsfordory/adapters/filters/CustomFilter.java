@@ -31,6 +31,12 @@ public class CustomFilter extends Filter {
     protected FilterResults performFiltering(CharSequence constraint) {
         FilterResults results=new FilterResults();
 
+        if (filterList == null) {
+            results.count = 0;
+            results.values = new ArrayList<>();
+            return results;
+        }
+
         //CHECK CONSTRAINT VALIDITY
         if(constraint != null && constraint.length() > 0)
         {
