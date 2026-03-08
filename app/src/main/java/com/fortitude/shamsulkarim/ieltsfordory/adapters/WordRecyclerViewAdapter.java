@@ -45,12 +45,18 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     boolean connected = false;
     int favoriteLevel;
 
+    Typeface ABeeZee;
+    Typeface ABeeZeeItalic;
+
     BeginnerWordDatabase beginnerDatabase;
     IntermediatewordDatabase intermediatDatabase;
     AdvancedWordDatabase advancedDatabase;
 
     public WordRecyclerViewAdapter(Context context, ArrayList<Object> words) {
         this.context = context;
+
+        this.ABeeZee = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Regular.ttf");
+        this.ABeeZeeItalic = Typeface.createFromAsset(context.getAssets(),"fonts/ABeeZee-Italic.ttf");
 
         sp = context.getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
         favoriteLevel = sp.getInt("prevWordSelection",0);
@@ -180,50 +186,27 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     }
 
     private void favoriteWordChecker(){
-
-
-
         beginnerFav.clear();
-
+        Cursor beginnerRes = null;
 
         if( favoriteLevel == 0){
-            Cursor beginnerRes = beginnerDatabase.getData();
+            beginnerRes = beginnerDatabase.getData();
+        } else if( favoriteLevel == 1){
+            beginnerRes = intermediatDatabase.getData();
+        } else if( favoriteLevel == 2){
+            beginnerRes = advancedDatabase.getData();
+        }
 
-
+        if (beginnerRes != null) {
+            int count = beginnerRes.getCount();
+            if (beginnerFav instanceof ArrayList) {
+                ((ArrayList<String>) beginnerFav).ensureCapacity(count);
+            }
             while (beginnerRes.moveToNext()){
-
                 beginnerFav.add(beginnerRes.getString(2));
-
             }
+            beginnerRes.close();
         }
-
-        if( favoriteLevel == 1){
-
-            Cursor beginnerRes = intermediatDatabase.getData();
-
-
-            while (beginnerRes.moveToNext()){
-
-                beginnerFav.add(beginnerRes.getString(2));
-
-            }
-        }
-
-        if( favoriteLevel == 2){
-
-                Cursor beginnerRes = advancedDatabase.getData();
-
-
-                while (beginnerRes.moveToNext()){
-
-                    beginnerFav.add(beginnerRes.getString(2));
-
-
-            }
-        }
-
-
-
     }
 
 
@@ -271,9 +254,6 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
         public WordViewHolder(View itemView) {
             super(itemView);
 
-
-            Typeface ABeeZee = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Regular.ttf");
-            Typeface ABeeZeeItalic  = Typeface.createFromAsset(itemView.getContext().getAssets(),"fonts/ABeeZee-Italic.ttf");
 
             englishLanguage = (TextView)itemView.findViewById(R.id.card_language);
             wordView = (TextView)itemView.findViewById(R.id.favorite_card_word);
