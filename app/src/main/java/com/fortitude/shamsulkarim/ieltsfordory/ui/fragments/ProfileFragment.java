@@ -309,10 +309,14 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
 
     public String getFormatedTime(int h, int m) {
+        String oldDateString = h + ":" + m;
+        return formatDate(oldDateString);
+    }
+
+    public String formatDate(String oldDateString) {
         final String OLD_FORMAT = "HH:mm";
         final String NEW_FORMAT = "hh:mm a";
 
-        String oldDateString = h + ":" + m;
         String newDateString = "";
 
         try {
