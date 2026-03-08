@@ -39,14 +39,16 @@ public class CustomFilter extends Filter {
             //STORE OUR FILTERED PLAYERS
             ArrayList<Word> filteredPlayers=new ArrayList<>();
 
-            for (int i=0;i<filterList.size();i++)
-            {
-                //CHECK
-                Word word = (Word) filterList.get(i);
-                if(word.getWord().toUpperCase().contains(constraint))
+            if (filterList != null) {
+                for (int i=0;i<filterList.size();i++)
                 {
-                    //ADD PLAYER TO FILTERED PLAYERS
-                    filteredPlayers.add(word);
+                    //CHECK
+                    Word word = (Word) filterList.get(i);
+                    if(word.getWord().toUpperCase().contains(constraint))
+                    {
+                        //ADD PLAYER TO FILTERED PLAYERS
+                        filteredPlayers.add(word);
+                    }
                 }
             }
 
@@ -54,9 +56,13 @@ public class CustomFilter extends Filter {
             results.values=filteredPlayers;
         }else
         {
-            results.count=filterList.size();
-            results.values=filterList;
-
+            if (filterList != null) {
+                results.count=filterList.size();
+                results.values=filterList;
+            } else {
+                results.count=0;
+                results.values=new ArrayList<Object>();
+            }
         }
 
 
