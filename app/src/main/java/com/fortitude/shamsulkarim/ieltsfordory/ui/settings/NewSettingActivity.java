@@ -1023,9 +1023,6 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                         }
 
 
-                        // [START_EXCLUDE]
-                        // hideProgressDialog();
-                        // [END_EXCLUDE]
                     }
                 });
     }
