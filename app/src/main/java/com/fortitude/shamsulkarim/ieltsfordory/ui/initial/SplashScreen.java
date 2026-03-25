@@ -17,12 +17,9 @@ import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
 
 public class SplashScreen extends AppCompatActivity {
 
-//    SQL Database Initialization
-    //--------------------------------------------
     private BeginnerWordDatabase beginnerDatabase;
     private IntermediatewordDatabase intermediateDatabase;
     private AdvancedWordDatabase advanceDatabase;
-//    private PublisherInterstitialAd mPublisherInterstitialAd;
 
     private SharedPreferences sp;
     private int cb;
@@ -57,15 +54,8 @@ public class SplashScreen extends AppCompatActivity {
 
 
         if(!sp.contains("favoriteCountProfile")){
-
             sp.edit().putInt("favoriteCountProfile",0).apply();
-
-
-        }else {
-
-
         }
-
 
         initializingSQLDatabase();
         addBeginnerWordToSQLite();
@@ -75,26 +65,11 @@ public class SplashScreen extends AppCompatActivity {
         launchMainActivity();
 
         if(!sp.contains("wordsPerSession")){
-
             sp.edit().putInt("wordsPerSession",5).apply();
-
-        }else {
-
-
-
         }
         if(!sp.contains("repeatationPerSession")){
-
             sp.edit().putInt("repeatationPerSession",5).apply();
-
-        }else {
-
-
-
         }
-
-//        Toast.makeText(this,"Repeatation: "+repeatationPerSession+" words: "+ wordsPerSession, Toast.LENGTH_SHORT).show();
-//
 
     }
 
@@ -133,8 +108,6 @@ public class SplashScreen extends AppCompatActivity {
         intermediateDatabase = new IntermediatewordDatabase(this);
     }
 
-// SQL Database Initialization
-//---------------------------------------------------
     private void addBeginnerWordToSQLite(){
 
         SharedPreferences sp = this.getSharedPreferences("com.example.shamsulkarim.vastvocabulary", Context.MODE_PRIVATE);
@@ -158,31 +131,11 @@ public class SplashScreen extends AppCompatActivity {
 
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
-
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
                 beginnerDatabase.insertData(""+i,"false","false");
-
-
-
-
             }
             sp.edit().putInt("beginnerWordCount",CURRENTBEGINNERCOUNT).apply();
-
-
-
-
-        }else {
-
-
-
         }
-
-
-
-
-
-
 
     }
 
@@ -207,20 +160,9 @@ public class SplashScreen extends AppCompatActivity {
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
                 intermediateDatabase.insertData(""+i,"false","false");
-
             }
             sp.edit().putInt("intermediateWordCount",CURRENTBEGINNERCOUNT).apply();
-
-
-
-
-        }else {
-
-
-
-
         }
 
     }
@@ -247,24 +189,12 @@ public class SplashScreen extends AppCompatActivity {
 
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
-
             for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
                 advanceDatabase.insertData(""+i,"false","false");
-
-
-
-
             }
             sp.edit().putInt("advanceWordCount",CURRENTBEGINNERCOUNT).apply();
         }
 
     }
-
-
-
-
-
-
 
 }
