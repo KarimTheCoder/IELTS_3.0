@@ -16,7 +16,7 @@ android {
         applicationId "com.fortitude.shamsulkarim.ieltsfordory"
         minSdk 26
         targetSdk 36
-        versionCode 41
+        versionCode 42
         versionName "3.9.12"
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
