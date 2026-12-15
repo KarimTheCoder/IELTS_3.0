@@ -6,8 +6,6 @@ import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.net.Uri;
 
-import androidx.annotation.NonNull;
-import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import androidx.cardview.widget.CardView;
@@ -18,15 +16,13 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
-import com.anjlab.android.iab.v3.BillingProcessor;
-import com.anjlab.android.iab.v3.TransactionDetails;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.AdRemovalBilling;
 
-public class StartTrainingActivity extends AppCompatActivity implements View.OnClickListener, BillingProcessor.IBillingHandler{
+public class StartTrainingActivity extends AppCompatActivity implements View.OnClickListener{
 
     private TextView learnedText,leftText;
     private RoundCornerProgressBar progressBar;
@@ -38,13 +34,12 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
     int i = 0;
     CardView pro, removeAds;
     int totalMistakeCount;
-    BillingProcessor bp;
+    AdRemovalBilling billing;
     SharedPreferences sp;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        requestWindowFeature(Window.FEATURE_NO_TITLE);
         setRequestedOrientation (ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
@@ -134,7 +129,8 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         pro.setPreventCornerOverlap(false);
         removeAds.setPreventCornerOverlap(false);
 
-        bp = new BillingProcessor(this, "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlOSgGRFe8nOo3UfthotojrY4Vb9nBXYjqNHHR8ZabmMdpMVQWjG5SpuaLCQ1e+AjX+2Zsw6t9AHt9IGxIJuTmqlTd2sr7gCvtKwn6nIHvkGzOvYUsaVXteUoGEJP9lPMvja3vo0CxKXLwtCHxE1rCeKa1Wr1E/H0gMXH6eS91O0VRjzGBW/e+zgYm0ek/0g1bt9e7Vz6P3BfOj6DFhfzYAoaMhT2iw8kOr8yups6aAkkAprvyoUz78Au6u141y9LGYgEZK0mEXB83vOWetlrigJmGyfyrKXfGMZMIxcFdW49ZdjYBIlomw++9MEmMb1KChcTQldKl2BZ4ATRw5BCswIDAQAB", this);
+        billing = new AdRemovalBilling(this, sp);
+        billing.start();
 
         pro.setOnClickListener(this);
         removeAds.setOnClickListener(this);
@@ -209,30 +205,17 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
 
         if( v == removeAds){
-            bp.purchase(this,"com.fortitude.shamsulkarim.ieltsfordory.adremove");
+            billing.launchPurchase();
 
         }
 
     }
 
     @Override
-    public void onProductPurchased(@NonNull String productId, @Nullable TransactionDetails details) {
-        Toast.makeText(this,"Purchased",Toast.LENGTH_SHORT).show();
-        sp.edit().putInt("cb", 1).apply();
-    }
-
-    @Override
-    public void onPurchaseHistoryRestored() {
-
-    }
-
-    @Override
-    public void onBillingError(int errorCode, @Nullable Throwable error) {
-
-    }
-
-    @Override
-    public void onBillingInitialized() {
-
+    protected void onDestroy() {
+        if (billing != null) {
+            billing.end();
+        }
+        super.onDestroy();
     }
 }

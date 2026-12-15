@@ -15,6 +15,46 @@
       },
       "oauth_client": [
         {
+          "client_id": "316697934605-2ickepf9eplg845ao1vsintouiusmt8v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltsfordory",
+            "certificate_hash": "99c589ae8f043d5d061f25e32ec3c36809e20cbb"
+          }
+        },
+        {
+          "client_id": "316697934605-36881t61cdu6kbvku4loocr2pjl6jf31.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltsfordory",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
+          "client_id": "316697934605-rro8ucsob0sotpcmogi7liso5043f6bp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltsfordory",
+            "certificate_hash": "19351f85696ffe7119ec463bbe7c97c51e4112dd"
+          }
+        },
+        {
+          "client_id": "316697934605-rtk6g4u7o7jkvg9nct839jvlcou8ce48.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltsfordory",
+            "certificate_hash": "4ea4493984c9ad436a1ef7e894d736c1e9a559af"
+          }
+        },
+        {
+          "client_id": "316697934605-shrn3bcplk2jtmhmbmuprod1gujom29m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltsfordory",
+            "certificate_hash": "ca83299db58a0961cf96d183eceb79005b00eaf2"
+          }
+        },
+        {
           "client_id": "316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -25,15 +65,66 @@
         }
       ],
       "services": {
-        "analytics_service": {
-          "status": 1
-        },
         "appinvite_service": {
-          "status": 1,
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316697934605:android:46d3279457534e11",
+        "android_client_info": {
+          "package_name": "com.fortitude.shamsulkarim.ieltspro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "316697934605-5c42vup0f0trcsjg8qc11shkdcc9gjl1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltspro",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
         },
-        "ads_service": {
-          "status": 2
+        {
+          "client_id": "316697934605-6de9vr1an55f85huprebskr2kk0eeoo1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltspro",
+            "certificate_hash": "99c589ae8f043d5d061f25e32ec3c36809e20cbb"
+          }
+        },
+        {
+          "client_id": "316697934605-d7bqrorlr0fkqlmo54kv4bnn2oj4mjnp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.ieltspro",
+            "certificate_hash": "4ea4493984c9ad436a1ef7e894d736c1e9a559af"
+          }
+        },
+        {
+          "client_id": "316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyHgjFVe-TdCiOg-yqcBUV1_SYFlkQkzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "316697934605-s2169n39e3tpdovdeom1btavhatpkv17.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

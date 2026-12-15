@@ -27,7 +27,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.database.AdvancedWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.database.BeginnerWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.database.IntermediatewordDatabase;
 import com.github.clans.fab.FloatingActionButton;
-import com.muddzdev.styleabletoastlibrary.StyleableToast;
+import io.github.muddz.styleabletoast.StyleableToast;
 
 import java.util.ArrayList;
 import java.util.List;

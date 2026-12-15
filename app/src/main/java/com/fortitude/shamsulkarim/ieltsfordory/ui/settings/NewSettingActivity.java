@@ -1,6 +1,5 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui.settings;
 
-import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -12,6 +11,7 @@ import androidx.activity.result.ActivityResultCallback;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import androidx.cardview.widget.CardView;
@@ -36,12 +36,15 @@ import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
+import com.google.android.gms.auth.api.signin.GoogleSignInStatusCodes;
 import com.google.android.gms.common.api.ApiException;
+import com.google.android.gms.common.api.CommonStatusCodes;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.firebase.auth.AuthCredential;
 import com.google.firebase.auth.AuthResult;
 import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseAuthRecentLoginRequiredException;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.auth.GoogleAuthProvider;
 import com.google.firebase.database.ChildEventListener;
@@ -76,6 +79,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private boolean switchState = true;
     private ProgressBar progressBar;
     private CardView privacyPolicyCard;
+    private CardView deleteAccountCard;
 
     // google sign in
     private static final String TAG = "GoogleActivity";
@@ -108,6 +112,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         recyclerView.setAdapter(adapter);
         privacyPolicyCard = findViewById(R.id.privacy_policy_card);
         privacyPolicyCard.setOnClickListener(this);
+        deleteAccountCard = findViewById(R.id.delete_account_card);
+        deleteAccountCard.setOnClickListener(this);
 
 
         progressBar =  findViewById(R.id.progressbar);
@@ -294,37 +300,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                         new ActivityResultCallback<ActivityResult>() {
                             @Override
                             public void onActivityResult(ActivityResult result) {
-
-                                if (result.getResultCode() == Activity.RESULT_OK) {
-                                    Intent data = result.getData();
-                                    int requestCode = result.getResultCode();
-
-                                    // Do something with the data
-
-//                                    signInAndSync.authenticateUser( data);
-
-                                    Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
-                                    try {
-                                        // Google Sign In was successful, authenticate with Firebase
-                                        GoogleSignInAccount account = task.getResult(ApiException.class);
-                                        firebaseAuthWithGoogle(account);
-                                        //progressDialog.show();
-                                        progressCompleted(false);
-                                        // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
-                                    } catch (ApiException e) {
-                                        // Google Sign In failed, update UI appropriately
-                                        Log.w(TAG, "Google sign in failed", e);
-                                        //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
-                                        // [START_EXCLUDE]
-                                        updateUI(null);
-                                        // [END_EXCLUDE]
-                                    }
-                                }
-
-
-
-
-
+                                authenticateGoogleSignIn(result.getData());
                             }
                         }
                 );
@@ -422,6 +398,56 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
             Intent rateApp = new Intent(Intent.ACTION_VIEW, appUrl);
             this.startActivity(rateApp);
 
+        }
+
+        if (v == deleteAccountCard) {
+            confirmDeleteAccount();
+        }
+    }
+
+    private void confirmDeleteAccount() {
+        if (mAuth.getCurrentUser() == null) {
+            Toast.makeText(this, "Sign in first, then you can delete the account", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        new AlertDialog.Builder(this)
+                .setTitle("Delete account")
+                .setMessage("This deletes your sign-in account and the progress stored with it. Words saved on this device stay on the device. This cannot be undone.")
+                .setNegativeButton(android.R.string.cancel, null)
+                .setPositiveButton("Delete", (dialog, which) -> deleteAccount())
+                .show();
+    }
+
+    private void deleteAccount() {
+        FirebaseUser user = mAuth.getCurrentUser();
+        if (user == null) {
+            Toast.makeText(this, "Sign in first, then you can delete the account", Toast.LENGTH_LONG).show();
+            return;
+        }
+
+        progressCompleted(false);
+        String uid = user.getUid();
+        OnCompleteListener<Void> deleteUser = task -> {
+            progressCompleted(true);
+            if (!task.isSuccessful()) {
+                if (task.getException() instanceof FirebaseAuthRecentLoginRequiredException) {
+                    Toast.makeText(this, "Sign in again, then delete the account", Toast.LENGTH_LONG).show();
+                    signIn();
+                } else {
+                    Toast.makeText(this, "Could not delete the account", Toast.LENGTH_LONG).show();
+                }
+                return;
+            }
+            signOut();
+            Toast.makeText(this, "Account deleted", Toast.LENGTH_SHORT).show();
+        };
+
+        if (ref != null) {
+            ref.child(uid).removeValue().addOnCompleteListener(removeTask ->
+                    user.delete().addOnCompleteListener(deleteUser));
+        } else {
+            user.delete().addOnCompleteListener(deleteUser);
         }
     }
 
@@ -987,6 +1013,42 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     }
 
     // Google Sign in methods
+
+    private void authenticateGoogleSignIn(Intent data) {
+        if (data == null) {
+            updateUI(null);
+            return;
+        }
+
+        Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+        try {
+            GoogleSignInAccount account = task.getResult(ApiException.class);
+            if (account.getIdToken() == null) {
+                Log.w(TAG, "Google sign in returned no ID token");
+                Toast.makeText(this, "Google did not return a sign-in token", Toast.LENGTH_LONG).show();
+                updateUI(null);
+                return;
+            }
+            progressCompleted(false);
+            firebaseAuthWithGoogle(account);
+        } catch (ApiException e) {
+            Log.w(TAG, "Google sign in failed. status=" + e.getStatusCode(), e);
+            if (e.getStatusCode() != GoogleSignInStatusCodes.SIGN_IN_CANCELLED) {
+                Toast.makeText(this, signInErrorMessage(e.getStatusCode()), Toast.LENGTH_LONG).show();
+            }
+            updateUI(null);
+        }
+    }
+
+    private String signInErrorMessage(int statusCode) {
+        if (statusCode == CommonStatusCodes.DEVELOPER_ERROR) {
+            return "Sign-in was rejected for this app build. Add this signing certificate's SHA-1 in Firebase, then reinstall.";
+        }
+        if (statusCode == CommonStatusCodes.NETWORK_ERROR) {
+            return "Sign-in failed because the network is unavailable.";
+        }
+        return "Google sign-in failed (" + statusCode + ")";
+    }
 
     private void firebaseAuthWithGoogle(GoogleSignInAccount acct) {
         Log.d(TAG, "firebaseAuthWithGoogle:" + acct.getId());

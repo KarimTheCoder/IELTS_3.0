@@ -3,7 +3,6 @@ package com.fortitude.shamsulkarim.ieltsfordory.ui.initial;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.database.sqlite.SQLiteDatabase;
 import android.os.Handler;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
@@ -34,7 +33,6 @@ public class SplashScreen extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
         setContentView(R.layout.activity_splash_screen);
@@ -166,11 +164,6 @@ public class SplashScreen extends AppCompatActivity {
 
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
 
-            SQLiteDatabase db = beginnerDatabase.getWritableDatabase();
-            db.beginTransaction();
-            try {
-                for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
-
             beginnerDatabase.insertBulkData(PREVIOUSBEGINNERCOUNT, CURRENTBEGINNERCOUNT, "false", "false");
 
             sp.edit().putInt("beginnerWordCount",CURRENTBEGINNERCOUNT).apply();
@@ -241,11 +234,6 @@ public class SplashScreen extends AppCompatActivity {
 
 
         if(CURRENTBEGINNERCOUNT > PREVIOUSBEGINNERCOUNT){
-
-            SQLiteDatabase db = advanceDatabase.getWritableDatabase();
-            db.beginTransaction();
-            try {
-                for(int i = PREVIOUSBEGINNERCOUNT; i < CURRENTBEGINNERCOUNT; i++){
 
             advanceDatabase.insertBulkData(PREVIOUSBEGINNERCOUNT, CURRENTBEGINNERCOUNT, "false", "false");
 
